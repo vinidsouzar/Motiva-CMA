@@ -37,42 +37,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-
       <h3>01 · VISÃO GERAL</h3>
-
       <a href="#01-apresentação-do-projeto">Apresentação do projeto</a>
-
       <p>Objetivo, proposta e escopo do CMA.</p>
-
     </td>
     <td width="50%" valign="top">
-
       <h3>02 · CONTEXTO</h3>
-
       <a href="#02-contexto-e-problema">Contexto e problema</a>
-
       <p>Cenário operacional e desafios identificados.</p>
-
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
       <h3>03 · EQUIPAMENTOS</h3>
-
       <a href="#03-equipamentos-contemplados">Equipamentos contemplados</a>
-
       <p>Categorias ITS abrangidas pela proposta.</p>
-
     </td>
     <td width="50%" valign="top">
-
       <h3>04 · DOCUMENTAÇÃO</h3>
-
       <a href="#04-documentação-técnica">Documentação técnica</a>
-
       <p>Acesso aos documentos complementares.</p>
-
     </td>
   </tr>
 </table>
