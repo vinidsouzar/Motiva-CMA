@@ -138,8 +138,6 @@ Relacionar os resultados das três frentes e apresentar como eles orientaram as 
 
 ---
 
-<div align="center">
-
 <h2>04. Dados e indicadores</h2>
 
 </div>
@@ -215,8 +213,6 @@ Para a demonstração da proposta, serão utilizados dados simulados, identifica
 
 ---
 
-<div align="center">
-
 <h2>05. Arquitetura do CMA</h2>
 
 </div>
@@ -256,8 +252,6 @@ Apresentar os componentes computacionais previstos, suas funções e as tecnolog
 **Documento complementar:** [`docs/arquitetura-decisao.md`](docs/arquitetura-decisao.md).
 
 ---
-
-<div align="center">
 
 <h2>06. Diagnóstico, classificação e priorização de manutenção</h2>
 
@@ -322,8 +316,6 @@ Apresentar como serão considerados o custo de esperar, os equipamentos que deix
 
 ---
 
-<div align="center">
-
 <h2>07. Funcionalidades e visualizações do painel operacional</h2>
 
 </div>
@@ -378,8 +370,6 @@ Explicar como as três visualizações principais — tendência, comparação d
 
 ---
 
-<div align="center">
-
 <h2>08. Análise computacional e inteligência artificial</h2>
 
 </div>
@@ -427,8 +417,6 @@ Explicar como as recomendações serão apresentadas aos responsáveis pela manu
 </p>
 
 ---
-
-<div align="center">
 
 <h2>09. Planejamento da Sprint 2</h2>
 
