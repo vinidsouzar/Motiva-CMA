@@ -6,20 +6,23 @@ Nesta frente a equipe fez **as três opções**: A (regras de diagnóstico e pri
 
 ![Arquitetura do CMA](../diagramas/arquitetura.png)
 
-O CMA tem seis camadas. Cada uma recebe o resultado da anterior:
+O CMA segue as cinco camadas propostas no desafio da Motiva. Cada uma recebe o resultado da anterior, e o painel mostra o que a última decide:
 
 | Camada | O que faz | Entra | Sai |
 |---|---|---|---|
-| 1. Fontes de dados | Origem das informações | Telemetria dos equipamentos (PMV, CFTV, SAT, SCA, Callbox), sistemas da operação (cadastro, ocorrências, ordens de serviço) e dados externos | Registros brutos |
-| 2. Aquisição e validação | Recebe os dados e confere formato, faixas de valor, duplicados e ausentes | Registros brutos | Registros válidos, e erros sinalizados para correção |
-| 3. Organização dos dados | Guarda cadastro, leituras, ocorrências e manutenções, mais os parâmetros configuráveis (pesos, curvas e limites) | Registros válidos | Histórico consultável, sem sobrescrever nada (trilha de auditoria) |
-| 4. Processamento e diagnóstico | Calcula os indicadores, o índice de saúde, a tendência e detecta equipamento que parou de reportar | Histórico | Índice, classe e tendência de cada equipamento |
-| 5. Decisão | Combina condição, tendência e criticidade em uma regra, explica a decisão e monta o plano de trabalho | Resultados do diagnóstico e criticidade | Ação recomendada com justificativa e plano da semana |
-| 6. Apresentação e ação | Painel, plano da semana com ordens de serviço e relatórios | Decisões | Informação para o gestor e a equipe de campo |
+| 1. Aquisição | Recebe os dados dos equipamentos (CFTV, PMV, SAT, SCA e Callbox), dos sistemas da operação (cadastro, histórico de alarmes, ocorrências e ordens de serviço) e, se a Motiva disponibilizar, dados externos como clima e tráfego | Fontes de dados | Registros brutos |
+| 2. Tratamento | Valida formato, faixas de valor e campos ausentes, identifica duplicidades e valores atípicos, registra a origem e a qualidade de cada dado e guarda o histórico sem sobrescrever nada | Registros brutos | Registros válidos; erros sinalizados para correção |
+| 3. Modelagem | Calcula os cinco indicadores, transforma cada um em nota por curvas configuráveis, estima a tendência por regressão linear e detecta, por regra, o equipamento que parou de reportar | Histórico | Notas, tendência e equipamentos sem dados |
+| 4. Diagnóstico | Calcula o índice de saúde de 0 a 100, classifica em normal, atenção ou crítica e estima o risco de falha pela condição e pela tendência | Notas e tendência | Índice, classe e dias até ficar crítico |
+| 5. Decisão | Combina condição, tendência e criticidade em uma regra (R0 a R9), monta a fila priorizada, explica a decisão e agrupa as visitas em um plano de trabalho | Diagnóstico e criticidade | Ação recomendada com regra e motivo registrados |
+
+**Sobre o risco de falha.** O desafio pede a probabilidade ou o risco de falha. Sem histórico real de falhas, não há base para uma probabilidade estatística confiável. Por isso o CMA estima o risco pela condição atual e pela tendência de queda (dias até ficar crítico) e o combina com a criticidade. Se a Motiva fornecer um histórico de falhas, essa estimativa pode evoluir para um modelo de aprendizado de máquina.
+
+O **painel operacional** apresenta o resultado: tendência com alertas por equipamento, índice de saúde comparativo e mapa dos equipamentos, além da fila de prioridades e do plano da semana.
 
 Há ainda dois blocos laterais:
 - **Aprendizagem com feedback:** o resultado de cada visita (confirmou o problema ou foi alarme falso) retorna ao CMA. O sistema pode sugerir ajustes nas regras, mas **só uma pessoa os aprova**.
-- **Evolução com IA (Sprints futuras):** detecção de comportamento fora do padrão e um assistente de consulta que resume e explica, sem decidir.
+- **Evolução com IA (Sprints futuras):** aprendizado de máquina com histórico real, detecção estatística de anomalias, métricas de qualidade da imagem das câmeras e um assistente de consulta que resume e explica, sem decidir.
 
 **Como os dados entram.** Na Sprint 02, por arquivos CSV (carga e validação). Em uma versão futura, por integração direta com os sistemas da Motiva, em formato a descobrir com a empresa. Quais dados externos (como clima e tráfego) a Motiva disponibiliza.
 
@@ -43,7 +46,7 @@ Um equipamento ruim, mas de pouca importância, pode ter risco menor que outro a
 
 ## 3. Opção A — Regras de diagnóstico e priorização
 
-### 3.1 Criticidade (1 a 5)
+### Criticidade (1 a 5)
 
 | Aspecto | Peso | Origem do dado |
 |---|---|---|
@@ -54,7 +57,7 @@ Um equipamento ruim, mas de pouca importância, pode ter risco menor que outro a
 
 Níveis: **ALTA** ≥ 3,8 · **MÉDIA** ≥ 3,0 · **BAIXA** abaixo disso. Os pesos e os limites são hipóteses da equipe, a calibrar com a Motiva.
 
-### 3.2 Regras, em ordem de prioridade
+### Regras, em ordem de prioridade
 
 **A primeira regra verdadeira vence.** Cada resultado mostra a regra e o motivo, e isso garante a rastreabilidade.
 
@@ -77,7 +80,7 @@ As quatro ações do enunciado (monitorar, inspecionar, programar manutenção e
 
 O limite de inoperância usado na R2 é **ilustrativo** (5 dias) e configurável. O valor real depende do contrato. A queda acentuada da R8 é de −0,5 ponto por dia, com R² ≥ 0,5. Esses números são da equipe.
 
-### 3.3 Exemplos de aplicação
+### Exemplos de aplicação
 
 Dia 90 da simulação (dados fictícios):
 
