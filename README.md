@@ -66,12 +66,6 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
 ---
 
-</div>
-
----
-
-<div align="center">
-
 <h2>03. Pesquisa e fundamentação</h2>
 
 </div>
