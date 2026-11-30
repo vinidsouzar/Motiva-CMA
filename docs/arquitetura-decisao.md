@@ -1,7 +1,5 @@
 # Arquitetura e Inteligência de Decisão
 
-> Etiquetas: **[DECISÃO]** decidido pela equipe · **[PROPOSTA]** ideia a validar · **[HIPÓTESE]** valor assumido, a calibrar na Sprint 02 · **[SIMULADO]** dado gerado pela equipe, não real · **[A VERIFICAR]** depende de fonte ainda não conferida.
-
 Nesta frente a equipe fez **as três opções**: A (regras de diagnóstico e priorização), B (tendência por regressão linear) e C (arquitetura da solução).
 
 ## 1. Opção C — Arquitetura do CMA
@@ -23,7 +21,7 @@ Há ainda dois blocos laterais:
 - **Aprendizagem com feedback:** o resultado de cada visita (confirmou o problema ou foi alarme falso) retorna ao CMA. O sistema pode sugerir ajustes nas regras, mas **só uma pessoa os aprova**.
 - **Evolução com IA (Sprints futuras):** detecção de comportamento fora do padrão e um assistente de consulta que resume e explica, sem decidir.
 
-**Como os dados entram [PROPOSTA].** Na Sprint 02, por arquivos CSV (carga e validação). Em uma versão futura, por integração direta com os sistemas da Motiva, em formato a descobrir com a empresa. **[A VERIFICAR]** Quais dados externos (como clima e tráfego) a Motiva disponibiliza.
+**Como os dados entram.** Na Sprint 02, por arquivos CSV (carga e validação). Em uma versão futura, por integração direta com os sistemas da Motiva, em formato a descobrir com a empresa. Quais dados externos (como clima e tráfego) a Motiva disponibiliza.
 
 ## 2. Como o CMA combina condição, risco e criticidade
 
@@ -54,7 +52,7 @@ Um equipamento ruim, mas de pouca importância, pode ter risco menor que outro a
 | Local de risco | 25% | Cadastro (por exemplo, serra, ponte, neblina) |
 | Redundância | 15% | Cadastro (existe outro equipamento que cobre?) |
 
-Níveis: **ALTA** ≥ 3,8 · **MÉDIA** ≥ 3,0 · **BAIXA** abaixo disso. **[HIPÓTESE]** pesos e limites a calibrar. O método de aspectos ponderados segue a ideia de criticidade por consequência de material técnico da Austroads **[A VERIFICAR — LINK]**.
+Níveis: **ALTA** ≥ 3,8 · **MÉDIA** ≥ 3,0 · **BAIXA** abaixo disso.  pesos e limites a calibrar. O método de aspectos ponderados segue a ideia de criticidade por consequência de material técnico da Austroads.
 
 ### 3.2 Regras, em ordem de prioridade
 
@@ -77,11 +75,11 @@ As quatro ações do enunciado (monitorar, inspecionar, programar manutenção e
 
 ![Matriz de decisão](../diagramas/matriz_decisao.png)
 
-**[HIPÓTESE]** O limite de inoperância usado na R2 é **ilustrativo** (5 dias) e configurável. O valor real depende do contrato. A queda acentuada da R8 é de −0,5 ponto por dia, com R² ≥ 0,5. Esses números são da equipe.
+O limite de inoperância usado na R2 é **ilustrativo** (5 dias) e configurável. O valor real depende do contrato. A queda acentuada da R8 é de −0,5 ponto por dia, com R² ≥ 0,5. Esses números são da equipe.
 
 ### 3.3 Exemplos de aplicação
 
-**[SIMULADO]** Dia 90 da simulação:
+ Dia 90 da simulação:
 
 | Equipamento | Índice | Criticidade | Ação | Regra | Por quê |
 |---|---|---|---|---|---|
@@ -121,7 +119,7 @@ As quatro ações do enunciado (monitorar, inspecionar, programar manutenção e
 
 ## 5. Painel operacional
 
-**[PROPOSTA]** O painel atende as três visualizações pedidas e acrescenta dois elementos de decisão.
+O painel atende as três visualizações pedidas e acrescenta dois elementos de decisão.
 
 | Visualização | O que mostra | Para que serve ao gestor |
 |---|---|---|
@@ -139,15 +137,15 @@ As quatro ações do enunciado (monitorar, inspecionar, programar manutenção e
 
 ![Comparação dos índices](../diagramas/grafico_comparacao.png)
 
-**Sobre o mapa.** O esboço mostra um **mapa linear por quilômetro** porque os dados simulados não têm coordenadas. A versão final deve usar **latitude e longitude** do cadastro para o mapa georreferenciado **[PROPOSTA]**. A informação nunca depende só da cor: cada status tem rótulo e forma ou textura.
+**Sobre o mapa.** O esboço mostra um **mapa linear por quilômetro** porque os dados simulados não têm coordenadas. A versão final deve usar **latitude e longitude** do cadastro para o mapa georreferenciado. A informação nunca depende só da cor: cada status tem rótulo e forma ou textura.
 
 ![Mapa linear](../diagramas/mapa_linear_km.png)
 
 ## 6. Do ranking ao plano de trabalho
 
-**[PROPOSTA]** Uma lista de equipamentos ordenada por risco ainda não é uma decisão: a equipe de campo faz poucas viagens por semana. Por isso o CMA deve, na Sprint 02, transformar a fila de prioridades em um plano de trabalho: o item mais importante define o destino e os equipamentos próximos (por exemplo, num raio de 10 km) aproveitam a mesma viagem. O que não couber fica adiado de forma explícita, com o **custo de esperar** ao lado (calculado pela tendência da seção 4), e o sistema avisa quando falta capacidade de equipe.
+Uma lista de equipamentos ordenada por risco ainda não é uma decisão: a equipe de campo faz poucas viagens por semana. Por isso o CMA deve, na Sprint 02, transformar a fila de prioridades em um plano de trabalho: o item mais importante define o destino e os equipamentos próximos (por exemplo, num raio de 10 km) aproveitam a mesma viagem. O que não couber fica adiado de forma explícita, com o **custo de esperar** ao lado (calculado pela tendência da seção 4), e o sistema avisa quando falta capacidade de equipe.
 
-**[HIPÓTESE]** O raio de agrupamento e o número de viagens por semana dependem da logística real e serão calibrados.
+O raio de agrupamento e o número de viagens por semana dependem da logística real e serão calibrados.
 
 ## 7. Papel da análise computacional e da inteligência artificial
 
@@ -165,7 +163,7 @@ As quatro ações do enunciado (monitorar, inspecionar, programar manutenção e
 | Resumir e explicar ocorrências | Assistente de linguagem com limites | **Sprint futura** | Resume e explica; **não decide** |
 | Prever falhas por aprendizado de máquina | — | **Não agora** | Exige histórico real de falhas rotulado; não temos dados reais |
 
-**[HIPÓTESE] Como isso ajuda as pessoas, a validar com usuários:** a reunião passa a partir de um plano com prioridades e motivos, não de uma lista; a explicação das regras ensina a pensar em risco como condição e consequência; o registro do resultado de cada visita vira memória da operação.
+Como isso ajuda as pessoas, a validar com usuários:** a reunião passa a partir de um plano com prioridades e motivos, não de uma lista; a explicação das regras ensina a pensar em risco como condição e consequência; o registro do resultado de cada visita vira memória da operação.
 
 ## 8. Limites desta proposta
 
