@@ -1,84 +1,23 @@
 
 <div align="center">
 
-<!-- Banner institucional da Motiva será inserido aqui futuramente -->
+<!-- Banner da Motiva será adicionado futuramente -->
 
 <h1>MOTIVA CMA</h1>
 
-<p><strong>Centro Inteligente de Monitoramento de Ativos Rodoviários</strong></p>
+<p>
+  <strong>Centro Inteligente de Monitoramento de Ativos Rodoviários</strong>
+</p>
 
-<p><sub>FIAP · 2026.2</sub></p>
+<p>
+  <sub>FIAP · 2026.2</sub>
+</p>
 
 </div>
 
 ---
 
-<div align="center">
-
-## NAVEGAÇÃO DO PROJETO
-
-<sub>DOCUMENTAÇÃO TÉCNICA · SPRINT 01</sub>
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>01 · CONTEXTO DO PROJETO</h3>
-
-<a href="#01-apresentação">01.1 — Apresentação</a>
-
-<br><br>
-
-<a href="#02-contexto-e-problema">01.2 — Contexto e problema</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 · PESQUISA E DADOS</h3>
-
-Pesquisa e fundamentação
-
-<br><br>
-
-Dados e indicadores
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 · SOLUÇÃO PROPOSTA</h3>
-
-Arquitetura da solução
-
-<br><br>
-
-Diagnóstico e priorização
-
-<br><br>
-
-Painel operacional
-
-<br><br>
-
-Análise computacional e inteligência artificial
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 · DESENVOLVIMENTO</h3>
-
-Planejamento da Sprint 02
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 id="01-apresentação">01. Apresentação</h2>
+## 01. Apresentação
 
 O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
 
@@ -100,7 +39,7 @@ Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propo
 
 ---
 
-<h2 id="02-contexto-e-problema">02. Contexto e problema</h2>
+## 02. Contexto e problema
 
 ### 2.1. Contexto operacional
 
@@ -128,6 +67,10 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
 <div align="center">
 
-**MOTIVA CMA · 2026.2**
+<strong>MOTIVA CMA</strong>
+
+<br>
+
+<sub>Centro Inteligente de Monitoramento de Ativos Rodoviários</sub>
 
 </div>
