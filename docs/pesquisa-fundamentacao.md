@@ -167,34 +167,71 @@ Para a demonstração acadêmica, serão utilizados dados simulados, devidamente
 
 ## 05. Referências e fontes consultadas
 
-### Regulamentação e documentação brasileira
+As informações utilizadas na fundamentação do CMA foram obtidas em documentos regulatórios, publicações institucionais e normas técnicas. Foram priorizadas fontes oficiais brasileiras relacionadas às concessões rodoviárias e ao funcionamento dos sistemas ITS, complementadas por normas internacionais de monitoramento de condição e diagnóstico.
 
-1. **AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES (ANTT).** Resolução nº 6.000, de 1º de dezembro de 2022. Aprova a segunda norma do Regulamento das Concessões Rodoviárias (RCR 2), relativa a bens, obras e serviços. Brasília, DF, 2022.  
-   [Consultar texto oficial da Resolução nº 6.000/2022](https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=5408&cod_modulo=161&numeroAto=00006000&orgao=DG%2FANTT%2FMI&pesquisa=true&seqAto=000&tipo=RES&valorAno=2022)
+### 5.1. Regulamentação brasileira
 
-2. **AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES (ANTT).** Resolução nº 6.079, de 26 de março de 2026. Altera normas do Regulamento das Concessões Rodoviárias, incluindo a Resolução nº 6.000/2022. Brasília, DF, 2026.  
-   [Consultar texto oficial da Resolução nº 6.079/2026](https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&cod_menu=5408&cod_modulo=161&numeroAto=00006079&orgao=DG%2FANTT%2FMT&pesquisa=true&seqAto=000&tipo=RES&valorAno=2026)
+**1. AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES (ANTT).** Resolução nº 6.000, de 1º de dezembro de 2022. Aprova a segunda norma do Regulamento das Concessões Rodoviárias (RCR 2), relativa a bens, obras e serviços. Brasília, DF, 2022.
 
-3. **DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES (DNIT).** Índice de Condição da Manutenção (ICM). Brasília, DF.  
-   [Consultar metodologia e informações oficiais do ICM](https://www.gov.br/dnit/pt-br/assuntos/infraestrutura-rodoviaria/icm)
+Documento utilizado como referência regulatória para os sistemas de controle e monitoramento de tráfego, especialmente os artigos 179 a 186, que abordam monitoramento de tráfego, sensoriamento veicular, PMVs, sensoriamento meteorológico e CFTV.
 
-4. **MOTIVA RODOVIAS.** Serviços e atendimento ao usuário — CCR SPVias. Informações institucionais sobre Callboxes e Centro de Controle Operacional.  
-   [Consultar página institucional](https://rodovias.motiva.com.br/spvias/servicos/servicos-ccr/)
+**Fonte oficial — texto integral:**
+https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7796&cod_modulo=161&link=S&numeroAto=00006000&orgao=DG%2FANTT%2FMI&seqAto=000&tipo=RES&valorAno=2022
 
-### Normas técnicas internacionais
+**Página institucional do RCR 2:**
+https://www.gov.br/antt/pt-br/assuntos/rodovias/normativos-de-rodovias/regulamentos-de-concessoes-rodoviarias/regulamento-de-concessoes-rodoviarias-rcr-2
 
-5. **INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 17359:2018 — *Condition monitoring and diagnostics of machines — General guidelines*. Genebra, 2018.  
-   [Consultar publicação oficial](https://www.iso.org/standard/71194.html)
+**2. DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES (DNIT).** Resolução nº 6, de 15 de outubro de 2025. Dispõe sobre a utilização do Índice de Condição da Manutenção das rodovias pavimentadas e não pavimentadas sob jurisdição do DNIT. Brasília, DF, 2025.
 
-6. **INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13374-1:2003 — *Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines*. Genebra, 2003.  
-   [Consultar publicação oficial](https://www.iso.org/standard/21832.html)
+Documento utilizado como referência brasileira para avaliação sistemática da condição de manutenção. Sua metodologia é direcionada à infraestrutura rodoviária, sendo utilizada no CMA apenas como referência conceitual para a organização de indicadores.
 
-7. **INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13379-1:2025 — *Condition monitoring and diagnostics of machine systems — Data interpretation and diagnostics techniques — Part 1: General guidelines*. Genebra, 2025.  
-   [Consultar publicação oficial](https://www.iso.org/standard/88027.html)
+**Fonte oficial — texto da resolução:**
+https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/tipo/resolucoes/resolucao-no-6-2025
 
-### Documentação do desafio
+**3. DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES (DNIT).** Índice de Condição da Manutenção (ICM). Brasília, DF.
 
-8. **MOTIVA.** Material institucional e documentação do desafio apresentados à equipe no kick-off do FIAP Enterprise Challenge 2026.2. Material fornecido no contexto acadêmico do projeto.
+Página institucional utilizada para compreender a finalidade do indicador, sua aplicação e as categorias de classificação da condição de manutenção.
+
+**Fonte oficial:**
+https://www.gov.br/dnit/pt-br/assuntos/infraestrutura-rodoviaria/icm
+
+### 5.2. Documentação institucional da Motiva
+
+**4. MOTIVA RODOVIAS.** Serviços e atendimento ao usuário — CCR SPVias.
+
+Página institucional consultada para compreender a aplicação dos telefones de emergência (Callbox), o registro de informações como quilômetro de origem e horário da ligação e a atuação do Centro de Controle Operacional (CCO).
+
+**Fonte oficial:**
+https://rodovias.motiva.com.br/spvias/servicos/servicos-ccr/
+
+### 5.3. Normas técnicas internacionais
+
+**5. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 17359:2018 — *Condition monitoring and diagnostics of machines — General guidelines*. Genebra, 2018.
+
+Norma utilizada como referência para a estruturação de programas de monitoramento de condição, seleção de parâmetros e acompanhamento do comportamento dos equipamentos.
+
+**Página oficial da norma:**
+https://www.iso.org/standard/71194.html
+
+**6. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13374-1:2003 — *Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines*. Genebra, 2003.
+
+Norma utilizada como referência para organização do processamento, comunicação e apresentação de informações em sistemas de monitoramento e diagnóstico.
+
+**Página oficial da norma:**
+https://www.iso.org/standard/21832.html
+
+**7. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13379-1:2025 — *Condition monitoring and diagnostics of machine systems — Data interpretation and diagnostics techniques — Part 1: General guidelines*. Genebra, 2025.
+
+Norma utilizada como referência para interpretação de dados, diagnóstico de sistemas monitorados e seleção de abordagens de diagnóstico.
+
+**Página oficial da norma:**
+https://www.iso.org/standard/88027.html
+
+### 5.4. Documentação acadêmica do desafio
+
+**8. MOTIVA.** Material institucional e documentação do desafio apresentados à equipe durante o kick-off do FIAP Enterprise Challenge 2026.2. Material fornecido no contexto acadêmico do projeto.
+
+Documento utilizado para contextualização do desafio, identificação das categorias de equipamentos ITS e compreensão das necessidades operacionais apresentadas à equipe.
 
 ---
 
