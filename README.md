@@ -23,17 +23,18 @@ O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma pr
 
 A iniciativa tem como propósito transformar informações técnicas, registros de ocorrências e históricos de manutenção em indicadores capazes de apoiar a identificação de anomalias, a avaliação da saúde dos ativos e a priorização de intervenções de manutenção.
 
+
 ### Equipamentos contemplados
 
-A proposta abrange cinco categorias de equipamentos de Sistemas Inteligentes de Transporte (ITS):
+A proposta abrange cinco categorias de equipamentos de Sistemas Inteligentes de Transporte (ITS), responsáveis por diferentes funções de monitoramento, comunicação e apoio à operação rodoviária.
 
-| Equipamento | Sigla |
-|:---|:---:|
-| Circuito Fechado de Televisão | **CFTV** |
-| Painéis de Mensagens Variáveis | **PMV** |
-| Sistemas de Análise de Tráfego | **SAT** |
-| Sistemas de Controle Ambiental | **SCA** |
-| Terminais de emergência (Callboxes) | **CALLBOX** |
+| Equipamento | Sigla | Função operacional |
+|:---|:---:|:---|
+| Circuito Fechado de Televisão | **CFTV** | Monitoramento visual da rodovia por câmeras, permitindo acompanhar ocorrências e apoiar a segurança viária. |
+| Painel de Mensagens Variáveis | **PMV** | Exibição de informações e orientações aos usuários, como alertas de trânsito, neblina e condições da via. |
+| Sistema de Análise de Tráfego | **SAT** | Coleta de dados de tráfego, incluindo volume, velocidade e classificação de veículos. |
+| Sistema de Controle Ambiental | **SCA** | Monitoramento das condições meteorológicas por meio de sensores e estações automatizadas. |
+| Terminal de Emergência (Callbox) | **CALLBOX** | Comunicação direta entre usuários da rodovia e o Centro de Controle Operacional (CCO), permitindo solicitar assistência. |
 
 Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propostos, o **PMV será adotado como equipamento piloto**, sem limitar a arquitetura e os critérios gerais de monitoramento às demais categorias.
 
