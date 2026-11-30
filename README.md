@@ -17,13 +17,23 @@
 
 ---
 
-## SUMÁRIO
+## ÍNDICE DO PROJETO
 
-- [01. Apresentação](#01-apresentação)
-- [02. Contexto e problema](#02-contexto-e-problema)
-  - [2.1. Contexto operacional](#21-contexto-operacional)
-  - [2.2. Problema identificado](#22-problema-identificado)
-  - [2.3. Necessidade da solução](#23-necessidade-da-solução)
+<sub>DOCUMENTAÇÃO TÉCNICA · MOTIVA CMA</sub>
+
+| SEÇÃO | CONTEÚDO |
+
+|:---:|:---|
+
+| [01](#01-apresentação) | **Apresentação** — Visão geral e equipamentos contemplados |
+
+| [02](#02-contexto-e-problema) | **Contexto e problema** — Cenário e necessidade da solução |
+
+| 2.1 | [Contexto operacional](#21-contexto-operacional) |
+
+| 2.2 | [Problema identificado](#22-problema-identificado) |
+
+| 2.3 | [Necessidade da solução](#23-necessidade-da-solução) |
 
 ---
 
