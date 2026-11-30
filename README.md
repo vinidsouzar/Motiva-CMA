@@ -42,7 +42,7 @@ A proposta contempla cinco categorias de equipamentos:
 | Terminais de emergência (Callboxes) | CALLBOX |
 
 <details>
-<summary> --> Entenda o equipamento piloto</summary>
+<summary> -> Entenda o equipamento piloto</summary>
 
 Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propostos, o PMV será adotado como equipamento piloto, sem limitar a arquitetura e os critérios gerais de monitoramento às demais categorias.
 
