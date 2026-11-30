@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/Motiva.jpg" alt="Motiva" width="220">
+<img src="assets/share-imagem.png" alt="Motiva" width="600">
   
 <h1>MOTIVA CMA</h1>
 
