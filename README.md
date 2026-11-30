@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/Motiva_logo_1280x640.webp" alt="Motiva" width="800">
+<img src="assets/Motiva_logo_1280x640.webp" alt="Motiva" width="1100">
   
 <h1>MOTIVA CMA</h1>
 
