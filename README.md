@@ -1,8 +1,6 @@
 # Motiva-CMA
 
-**Sprint Challenge FIAP | Motiva**
-
-*Centro Inteligente de Monitoramento de Ativos Rodoviários*
+**Sprint Challenge FIAP | Motiva** - *Centro Inteligente de Monitoramento de Ativos Rodoviários*
 
 ---
 
