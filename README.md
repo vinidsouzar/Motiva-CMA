@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🛣️ MOTIVA CMA
+# MOTIVA CMA
 
 ### Centro Inteligente de Monitoramento de Ativos Rodoviários
 
@@ -19,13 +19,13 @@
 
 ---
 
-## 📑 Sobre esta documentação
+##  Sobre esta documentação
 
 Este repositório apresenta a proposta de desenvolvimento do Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA), elaborada no contexto do Sprint Challenge FIAP em parceria com a Motiva.
 
 ---
 
-## 💡 1. Apresentação
+##  1. Apresentação
 
 O Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA) é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
 
@@ -50,7 +50,7 @@ Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propo
 
 ---
 
-## 🚧 2. Contexto e problema
+##  2. Contexto e problema
 
 ### 🌐 2.1 Contexto operacional
 
@@ -58,7 +58,7 @@ Os equipamentos de Sistemas Inteligentes de Transporte (ITS) desempenham um pape
 
 Entre esses equipamentos estão câmeras de monitoramento, painéis de mensagens variáveis, sensores de tráfego, estações meteorológicas e terminais de emergência. Distribuídos ao longo da malha rodoviária, esses ativos fornecem informações e serviços essenciais para o funcionamento da infraestrutura.
 
-### ⚠️ 2.2 Problema identificado
+###  2.2 Problema identificado
 
 Devido à sua distribuição geográfica e à necessidade de operação contínua, esses equipamentos estão sujeitos a falhas técnicas, degradação de componentes e interrupções de comunicação. Quando não identificadas ou tratadas adequadamente, essas ocorrências podem comprometer a disponibilidade dos serviços e impactar a operação da rodovia.
 
@@ -66,7 +66,7 @@ Um dos principais desafios identificados no contexto apresentado pela Motiva é 
 
 Nesse cenário, um alarme técnico isolado nem sempre representa a real prioridade de atendimento, pois a gravidade de uma ocorrência também depende da função do equipamento, de sua localização e do impacto que uma eventual falha pode causar.
 
-### 🎯 2.3 Necessidade da solução
+###  2.3 Necessidade da solução
 
 Diante desse cenário, torna-se necessário centralizar as informações dos ativos em uma estrutura capaz de acompanhar seu histórico operacional, identificar comportamentos anormais e avaliar suas condições ao longo do tempo.
 
