@@ -1,61 +1,68 @@
 
 <div align="center">
 
-  <img src="assets/banner-motiva.png" width="100%" alt="Identidade visual da Motiva">
+<!-- Espaço reservado para o banner da Motiva.
+     Adicionaremos a imagem quando criarmos a pasta assets. -->
 
+<p>
+  <strong>FIAP · ENTERPRISE CHALLENGE</strong>
   <br>
+  <sub>2026.2 · PROJETO DE DESENVOLVIMENTO</sub>
+</p>
 
-  <p><strong>FIAP · ENTERPRISE CHALLENGE · 2026.2</strong></p>
+<h1>MOTIVA CMA</h1>
 
-  <h1>MOTIVA CMA</h1>
+<h3>CENTRO INTELIGENTE DE MONITORAMENTO<br>DE ATIVOS RODOVIÁRIOS</h3>
 
-  <h3>Centro Inteligente de Monitoramento de Ativos Rodoviários</h3>
-
-  <br>
-
-  <p>
-    Inteligência operacional para uma infraestrutura rodoviária
-    mais eficiente e segura.
-  </p>
-
-  <br>
-
-  <p><strong>DOCUMENTAÇÃO TÉCNICA · SPRINT 01</strong></p>
+<p>
+  Inteligência operacional aplicada à manutenção preditiva<br>
+  de ativos da infraestrutura rodoviária.
+</p>
 
 </div>
 
 ---
 
-## SUMÁRIO
+<div align="center">
 
-<sub>NAVEGAÇÃO DO DOCUMENTO</sub>
+<sub>DOCUMENTAÇÃO DO PROJETO</sub>
 
-**01.** [Apresentação do projeto](#01-apresentação-do-projeto)
+<h2>ÍNDICE</h2>
 
-**02.** [Contexto e problema](#02-contexto-e-problema)
+<p>
+  Estrutura de navegação e conteúdos da Sprint 01.
+</p>
 
-&nbsp;&nbsp;&nbsp;&nbsp;2.1. [Contexto operacional](#21-contexto-operacional)
+</div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;2.2. [Problema identificado](#22-problema-identificado)
-
-&nbsp;&nbsp;&nbsp;&nbsp;2.3. [Necessidade da solução](#23-necessidade-da-solução)
+<ol>
+  <li>
+    <a href="#01-apresentação"><strong>Apresentação</strong></a>
+    <br>
+    <sub>Visão geral da solução, objetivo e equipamentos contemplados.</sub>
+  </li>
+  <br>
+  <li>
+    <a href="#02-contexto-e-problema"><strong>Contexto e problema</strong></a>
+    <br>
+    <sub>Cenário operacional, desafios identificados e necessidade da solução.</sub>
+  </li>
+</ol>
 
 ---
 
-# 01. Apresentação do projeto
+<h2 id="01-apresentação">01 / APRESENTAÇÃO</h2>
 
 O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
 
 A iniciativa tem como propósito transformar informações técnicas, registros de ocorrências e históricos de manutenção em indicadores capazes de apoiar a identificação de anomalias, a avaliação da saúde dos ativos e a priorização de intervenções de manutenção.
 
-Por meio da centralização e análise dessas informações, o CMA busca oferecer uma visão integrada dos equipamentos monitorados, contribuindo para uma gestão mais eficiente e orientada por dados.
-
-### Equipamentos contemplados
+### EQUIPAMENTOS CONTEMPLADOS
 
 A proposta abrange cinco categorias de equipamentos de Sistemas Inteligentes de Transporte (ITS):
 
 | EQUIPAMENTO | SIGLA |
-|:--|:--:|
+|:---|:---:|
 | Circuito Fechado de Televisão | **CFTV** |
 | Painéis de Mensagens Variáveis | **PMV** |
 | Sistemas de Análise de Tráfego | **SAT** |
@@ -66,27 +73,23 @@ Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propo
 
 ---
 
-# 02. Contexto e problema
+<h2 id="02-contexto-e-problema">02 / CONTEXTO E PROBLEMA</h2>
 
-### 2.1. Contexto operacional
+### 2.1 / CONTEXTO OPERACIONAL
 
 Os equipamentos de Sistemas Inteligentes de Transporte (ITS) desempenham um papel fundamental na operação das rodovias, contribuindo para o monitoramento do tráfego, a comunicação com os usuários e a segurança viária.
 
-Entre esses equipamentos estão câmeras de monitoramento, painéis de mensagens variáveis, sensores de tráfego, estações meteorológicas e terminais de emergência.
+Entre esses equipamentos estão câmeras de monitoramento, painéis de mensagens variáveis, sensores de tráfego, estações meteorológicas e terminais de emergência. Distribuídos ao longo da malha rodoviária, esses ativos fornecem informações e serviços essenciais para o funcionamento da infraestrutura.
 
-Distribuídos ao longo da malha rodoviária, esses ativos fornecem informações e serviços essenciais para o funcionamento da infraestrutura e para o suporte às atividades dos Centros de Controle Operacional (CCO).
+### 2.2 / PROBLEMA IDENTIFICADO
 
-### 2.2. Problema identificado
-
-Devido à sua distribuição geográfica e à necessidade de operação contínua, esses equipamentos estão sujeitos a falhas técnicas, degradação de componentes e interrupções de comunicação.
-
-Quando não identificadas ou tratadas adequadamente, essas ocorrências podem comprometer a disponibilidade dos serviços e impactar a operação da rodovia.
+Devido à sua distribuição geográfica e à necessidade de operação contínua, esses equipamentos estão sujeitos a falhas técnicas, degradação de componentes e interrupções de comunicação. Quando não identificadas ou tratadas adequadamente, essas ocorrências podem comprometer a disponibilidade dos serviços e impactar a operação da rodovia.
 
 Um dos principais desafios identificados no contexto apresentado pela Motiva é a dispersão das informações operacionais em diferentes sistemas, relatórios e planilhas.
 
 Nesse cenário, um alarme técnico isolado nem sempre representa a real prioridade de atendimento, pois a gravidade de uma ocorrência também depende da função do equipamento, de sua localização e do impacto que uma eventual falha pode causar.
 
-### 2.3. Necessidade da solução
+### 2.3 / NECESSIDADE DA SOLUÇÃO
 
 Diante desse cenário, torna-se necessário centralizar as informações dos ativos em uma estrutura capaz de acompanhar seu histórico operacional, identificar comportamentos anormais e avaliar suas condições ao longo do tempo.
 
@@ -98,10 +101,8 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
 <div align="center">
 
-  **MOTIVA CMA**
+<strong>MOTIVA CMA</strong>
 
-  <p>Monitoramento inteligente. Manutenção orientada por dados.</p>
-
-  <sub>FIAP · ENTERPRISE CHALLENGE · 2026.2</sub>
+<sub>MONITORAMENTO INTELIGENTE · MANUTENÇÃO ORIENTADA POR DADOS</sub>
 
 </div>
