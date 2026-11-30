@@ -1,8 +1,8 @@
 
 <div align="center">
 
-<!-- Banner da Motiva será adicionado futuramente -->
-
+<img src="assets/Motiva.jpg" alt="Motiva" width="220">
+  
 <h1>MOTIVA CMA</h1>
 
 <p>
