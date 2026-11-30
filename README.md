@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<!-- Banner da Motiva: inserir futuramente -->
+<!-- Banner institucional da Motiva será inserido aqui futuramente -->
 
-# MOTIVA CMA
+<h1>MOTIVA CMA</h1>
 
-**Centro Inteligente de Monitoramento de Ativos Rodoviários**
+<p><strong>Centro Inteligente de Monitoramento de Ativos Rodoviários</strong></p>
 
-*FIAP · 2026.2*
+<p><sub>FIAP · 2026.2</sub></p>
 
 </div>
 
@@ -15,48 +15,70 @@
 
 <div align="center">
 
-## SUMÁRIO
+## NAVEGAÇÃO DO PROJETO
 
-<sub>DOCUMENTAÇÃO DO PROJETO · SPRINT 01</sub>
+<sub>DOCUMENTAÇÃO TÉCNICA · SPRINT 01</sub>
 
 </div>
 
-<details open>
-<summary><strong>01 · CONTEXTO DO PROJETO</strong></summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- [Apresentação](#01-apresentação)
-- [Contexto e problema](#02-contexto-e-problema)
+<h3>01 · CONTEXTO DO PROJETO</h3>
 
-</details>
+<a href="#01-apresentação">01.1 — Apresentação</a>
 
-<details>
-<summary><strong>02 · PESQUISA E DADOS</strong></summary>
+<br><br>
 
-- Pesquisa e fundamentação
-- Dados e indicadores
+<a href="#02-contexto-e-problema">01.2 — Contexto e problema</a>
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><strong>03 · SOLUÇÃO PROPOSTA</strong></summary>
+<h3>02 · PESQUISA E DADOS</h3>
 
-- Arquitetura da solução
-- Diagnóstico e priorização
-- Painel operacional
-- Análise computacional e inteligência artificial
+Pesquisa e fundamentação
 
-</details>
+<br><br>
 
-<details>
-<summary><strong>04 · DESENVOLVIMENTO</strong></summary>
+Dados e indicadores
 
-- Planejamento da Sprint 02
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+<h3>03 · SOLUÇÃO PROPOSTA</h3>
+
+Arquitetura da solução
+
+<br><br>
+
+Diagnóstico e priorização
+
+<br><br>
+
+Painel operacional
+
+<br><br>
+
+Análise computacional e inteligência artificial
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 · DESENVOLVIMENTO</h3>
+
+Planejamento da Sprint 02
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 01. Apresentação
+<h2 id="01-apresentação">01. Apresentação</h2>
 
 O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
 
@@ -78,7 +100,7 @@ Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propo
 
 ---
 
-## 02. Contexto e problema
+<h2 id="02-contexto-e-problema">02. Contexto e problema</h2>
 
 ### 2.1. Contexto operacional
 
@@ -106,8 +128,6 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
 <div align="center">
 
-**MOTIVA CMA**
-
-<sub>FIAP · 2026.2</sub>
+**MOTIVA CMA · 2026.2**
 
 </div>
