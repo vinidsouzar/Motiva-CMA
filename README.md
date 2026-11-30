@@ -66,14 +66,6 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
 ---
 
-<div align="center">
-
-<strong>MOTIVA CMA</strong>
-
-<br>
-
-<sub>Centro Inteligente de Monitoramento de Ativos Rodoviários</sub>
-
 </div>
 
 ---
