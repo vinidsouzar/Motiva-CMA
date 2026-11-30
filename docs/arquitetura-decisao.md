@@ -52,7 +52,7 @@ Um equipamento ruim, mas de pouca importância, pode ter risco menor que outro a
 | Local de risco | 25% | Cadastro (por exemplo, serra, ponte, neblina) |
 | Redundância | 15% | Cadastro (existe outro equipamento que cobre?) |
 
-Níveis: **ALTA** ≥ 3,8 · **MÉDIA** ≥ 3,0 · **BAIXA** abaixo disso.  pesos e limites a calibrar. O método de aspectos ponderados segue a ideia de criticidade por consequência de material técnico da Austroads.
+Níveis: **ALTA** ≥ 3,8 · **MÉDIA** ≥ 3,0 · **BAIXA** abaixo disso. Os pesos e os limites são hipóteses da equipe, a calibrar com a Motiva.
 
 ### 3.2 Regras, em ordem de prioridade
 
@@ -79,7 +79,7 @@ O limite de inoperância usado na R2 é **ilustrativo** (5 dias) e configurável
 
 ### 3.3 Exemplos de aplicação
 
- Dia 90 da simulação:
+Dia 90 da simulação (dados fictícios):
 
 | Equipamento | Índice | Criticidade | Ação | Regra | Por quê |
 |---|---|---|---|---|---|
@@ -159,11 +159,11 @@ O raio de agrupamento e o número de viagens por semana dependem da logística r
 | Plano da semana | Agrupamento por trecho e capacidade | Não | Simples e explicável |
 | Calibrar regras com o resultado das visitas | Precisão por regra e validação em dados novos | Estatística supervisionada | Aprende com o feedback, com **aprovação humana** |
 | Comportamento fora do padrão | Detecção de anomalias (z-score, depois Isolation Forest) | **Sprint futura** | Onde regras fixas não enxergam |
-| Qualidade da imagem do CFTV | Análise de imagem | **Sprint futura** | **[HIPÓTESE]** viável, a testar |
+| Qualidade da imagem do CFTV | Análise de imagem | **Sprint futura** | viável, a testar |
 | Resumir e explicar ocorrências | Assistente de linguagem com limites | **Sprint futura** | Resume e explica; **não decide** |
 | Prever falhas por aprendizado de máquina | — | **Não agora** | Exige histórico real de falhas rotulado; não temos dados reais |
 
-Como isso ajuda as pessoas, a validar com usuários:** a reunião passa a partir de um plano com prioridades e motivos, não de uma lista; a explicação das regras ensina a pensar em risco como condição e consequência; o registro do resultado de cada visita vira memória da operação.
+**Como isso ajuda as pessoas (a validar com usuários):** a reunião passa a partir de um plano com prioridades e motivos, não de uma lista; a explicação das regras ensina a pensar em risco como condição e consequência; o registro do resultado de cada visita vira memória da operação.
 
 ## 8. Limites desta proposta
 
@@ -172,3 +172,4 @@ Como isso ajuda as pessoas, a validar com usuários:** a reunião passa a partir
 - Falhas súbitas não são previstas.
 - A integração com os sistemas reais da Motiva e a existência de dados reais ainda precisam ser esclarecidas com a empresa.
 ---
+
