@@ -1,41 +1,48 @@
 
 <div align="center">
 
-  <!-- BANNER INSTITUCIONAL: será adicionado posteriormente em assets/ -->
+  <img src="assets/banner-motiva.png" width="100%" alt="Identidade visual da Motiva">
 
   <br>
 
-  # MOTIVA CMA
+  <p><strong>FIAP · ENTERPRISE CHALLENGE · 2026.2</strong></p>
 
-  ### CENTRO INTELIGENTE DE MONITORAMENTO DE ATIVOS RODOVIÁRIOS
+  <h1>MOTIVA CMA</h1>
 
-  **FIAP · ENTERPRISE CHALLENGE · SPRINT 01 · 2026.2**
+  <h3>Centro Inteligente de Monitoramento de Ativos Rodoviários</h3>
 
   <br>
 
-  *Inteligência operacional para uma infraestrutura rodoviária mais eficiente e segura.*
+  <p>
+    Inteligência operacional para uma infraestrutura rodoviária
+    mais eficiente e segura.
+  </p>
+
+  <br>
+
+  <p><strong>DOCUMENTAÇÃO TÉCNICA · SPRINT 01</strong></p>
 
 </div>
 
 ---
 
-<div align="center">
+## SUMÁRIO
 
-  **NAVEGAÇÃO DO PROJETO**
+<sub>NAVEGAÇÃO DO DOCUMENTO</sub>
 
-  <sub>DOCUMENTAÇÃO · CONTEXTO · ESCOPO</sub>
+**01.** [Apresentação do projeto](#01-apresentação-do-projeto)
 
-</div>
+**02.** [Contexto e problema](#02-contexto-e-problema)
 
-| SEÇÃO | CONTEÚDO |
-|:---:|---|
-| **01** | [Apresentação do projeto](#01-apresentação-do-projeto) |
-| **02** | [Contexto e problema](#02-contexto-e-problema) |
-| **03** | [Equipamentos contemplados](#03-equipamentos-contemplados) |
+&nbsp;&nbsp;&nbsp;&nbsp;2.1. [Contexto operacional](#21-contexto-operacional)
+
+&nbsp;&nbsp;&nbsp;&nbsp;2.2. [Problema identificado](#22-problema-identificado)
+
+&nbsp;&nbsp;&nbsp;&nbsp;2.3. [Necessidade da solução](#23-necessidade-da-solução)
 
 ---
 
-## 01. Apresentação do projeto
+# 01. Apresentação do projeto
 
 O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
 
@@ -48,7 +55,7 @@ Por meio da centralização e análise dessas informações, o CMA busca oferece
 A proposta abrange cinco categorias de equipamentos de Sistemas Inteligentes de Transporte (ITS):
 
 | EQUIPAMENTO | SIGLA |
-|---|:---:|
+|:--|:--:|
 | Circuito Fechado de Televisão | **CFTV** |
 | Painéis de Mensagens Variáveis | **PMV** |
 | Sistemas de Análise de Tráfego | **SAT** |
@@ -59,7 +66,7 @@ Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propo
 
 ---
 
-## 02. Contexto e problema
+# 02. Contexto e problema
 
 ### 2.1. Contexto operacional
 
@@ -93,8 +100,8 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
   **MOTIVA CMA**
 
-  <sub>FIAP · ENTERPRISE CHALLENGE · 2026.2</sub>
+  <p>Monitoramento inteligente. Manutenção orientada por dados.</p>
 
-  *Monitoramento inteligente. Manutenção orientada por dados.*
+  <sub>FIAP · ENTERPRISE CHALLENGE · 2026.2</sub>
 
 </div>
