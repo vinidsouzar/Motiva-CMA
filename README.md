@@ -1,64 +1,63 @@
 
 <div align="center">
 
-# MOTIVA CMA
-
-### Centro Inteligente de Monitoramento de Ativos Rodoviários
-
-**Sprint Challenge FIAP | Motiva | 2026**
-
-*Transformando dados operacionais em decisões inteligentes para a manutenção rodoviária.*
+<img src="assets/banner-motiva.png" width="100%" alt="Motiva - Identidade visual do projeto CMA">
 
 <br>
 
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-2ea44f?style=for-the-badge)
-![FIAP](https://img.shields.io/badge/Projeto-FIAP-00599C?style=for-the-badge)
-![Tema](https://img.shields.io/badge/Tema-Manuten%C3%A7%C3%A3o%20Preditiva-6C63FF?style=for-the-badge)
+# MOTIVA CMA
+
+### CENTRO INTELIGENTE DE MONITORAMENTO DE ATIVOS RODOVIÁRIOS
+
+**SPRINT CHALLENGE FIAP · 2026**
+
+*Inteligência operacional para uma infraestrutura rodoviária mais eficiente e segura.*
 
 </div>
 
 ---
 
-##  Sobre esta documentação
+## SUMÁRIO
 
-Este repositório apresenta a proposta de desenvolvimento do Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA), elaborada no contexto do Sprint Challenge FIAP em parceria com a Motiva.
+- [01. Apresentação](#01-apresentação)
+- [02. Contexto e problema](#02-contexto-e-problema)
+  - [2.1. Contexto operacional](#21-contexto-operacional)
+  - [2.2. Problema identificado](#22-problema-identificado)
+  - [2.3. Necessidade da solução](#23-necessidade-da-solução)
 
 ---
 
-##  1. Apresentação
+## 01. Apresentação
 
-O Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA) é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
+O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
 
 A iniciativa tem como propósito transformar informações técnicas, registros de ocorrências e históricos de manutenção em indicadores capazes de apoiar a identificação de anomalias, a avaliação da saúde dos ativos e a priorização de intervenções de manutenção.
 
-A proposta contempla cinco categorias de equipamentos:
+### Equipamentos contemplados
+
+A proposta abrange cinco categorias de equipamentos de Sistemas Inteligentes de Transporte (ITS):
 
 | Equipamento | Sigla |
-|:---|:---:|
-| Circuito Fechado de Televisão | CFTV |
-| Painéis de Mensagens Variáveis | PMV |
-| Sistemas de Análise de Tráfego | SAT |
-| Sistemas de Controle Ambiental | SCA |
-| Terminais de emergência (Callboxes) | CALLBOX |
+|:--|:--:|
+| Circuito Fechado de Televisão | **CFTV** |
+| Painéis de Mensagens Variáveis | **PMV** |
+| Sistemas de Análise de Tráfego | **SAT** |
+| Sistemas de Controle Ambiental | **SCA** |
+| Terminais de emergência (Callboxes) | **CALLBOX** |
 
-<details>
-<summary> -> Entenda o equipamento piloto</summary>
-
-Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propostos, o PMV será adotado como equipamento piloto, sem limitar a arquitetura e os critérios gerais de monitoramento às demais categorias.
-
-</details>
+Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propostos, o **PMV será adotado como equipamento piloto**, sem limitar a arquitetura e os critérios gerais de monitoramento às demais categorias.
 
 ---
 
-##  2. Contexto e problema
+## 02. Contexto e problema
 
-### 2.1 Contexto operacional
+### 2.1. Contexto operacional
 
 Os equipamentos de Sistemas Inteligentes de Transporte (ITS) desempenham um papel fundamental na operação das rodovias, contribuindo para o monitoramento do tráfego, a comunicação com os usuários e a segurança viária.
 
 Entre esses equipamentos estão câmeras de monitoramento, painéis de mensagens variáveis, sensores de tráfego, estações meteorológicas e terminais de emergência. Distribuídos ao longo da malha rodoviária, esses ativos fornecem informações e serviços essenciais para o funcionamento da infraestrutura.
 
-### 2.2 Problema identificado
+### 2.2. Problema identificado
 
 Devido à sua distribuição geográfica e à necessidade de operação contínua, esses equipamentos estão sujeitos a falhas técnicas, degradação de componentes e interrupções de comunicação. Quando não identificadas ou tratadas adequadamente, essas ocorrências podem comprometer a disponibilidade dos serviços e impactar a operação da rodovia.
 
@@ -66,7 +65,7 @@ Um dos principais desafios identificados no contexto apresentado pela Motiva é 
 
 Nesse cenário, um alarme técnico isolado nem sempre representa a real prioridade de atendimento, pois a gravidade de uma ocorrência também depende da função do equipamento, de sua localização e do impacto que uma eventual falha pode causar.
 
-### 2.3 Necessidade da solução
+### 2.3. Necessidade da solução
 
 Diante desse cenário, torna-se necessário centralizar as informações dos ativos em uma estrutura capaz de acompanhar seu histórico operacional, identificar comportamentos anormais e avaliar suas condições ao longo do tempo.
 
@@ -78,7 +77,8 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 
 <div align="center">
 
-**MOTIVA CMA**  
-*Inteligência operacional a serviço da mobilidade.*
+**MOTIVA CMA**
+
+*Monitoramento inteligente. Manutenção orientada por dados.*
 
 </div>
