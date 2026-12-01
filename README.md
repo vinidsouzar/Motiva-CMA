@@ -287,7 +287,7 @@ Esta seção apresenta a organização dos componentes da solução e o fluxo de
 
 ![Arquitetura geral do CMA](diagramas/arquitetura.png)
 
-O CMA segue as cinco camadas propostas no desafio. Cada uma recebe o resultado da anterior, e o painel mostra o que a última decide.
+O CMA foi estruturado em cinco camadas, definidas pela equipe para organizar o fluxo de dados, processamento, diagnóstico e tomada de decisão. Cada camada recebe o resultado da anterior, e o painel apresenta as informações e decisões geradas pela última:
 
 | Camada | Responsabilidade |
 |:---|:---|
