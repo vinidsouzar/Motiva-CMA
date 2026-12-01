@@ -19,14 +19,12 @@
 
 ## Identificação da equipe
 
-| Integrante | RM |
-|---|---|
-| [Clara Mei Curvelo] | [RM: 575975] |
-| [Daniel Turatti] | [RM: 574215] |
-| [Vinicius de Souza Ramos] | [RM: 575185] |
-| [Gustavo Mathias] | [RM: 575347] |
-
----
+| **Integrante** | **Registro de Matrícula (RM)** |
+|:---|:---:|
+| Clara Mei Curvelo | 575975 |
+| Daniel Turatti | 574215 |
+| Vinicius de Souza Ramos | 575185 |
+| Gustavo Mathias | 575347 |
 
 ---
 
