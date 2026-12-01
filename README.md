@@ -266,7 +266,7 @@ Os pesos, as curvas e os limites são hipóteses da equipe. Foram definidos para
 
 ### 4.6. Dados simulados
 
-A equipe adotou o uso de dados simulados, seguindo as possibilidades estabelecidas nas orientações do desafio. Essa escolha permite construir cenários controlados de funcionamento dos equipamentos, representar diferentes condições operacionais e demonstrar a aplicação dos indicadores, das regras de diagnóstico e dos critérios de priorização de manutenção geral. A base foi desenvolvida de forma coerente com as características dos ativos monitorados, sem representar registros reais da Motiva:
+A equipe adotou o uso de dados simulados, seguindo as possibilidades estabelecidas nas orientações do desafio. Essa escolha permite construir cenários controlados de funcionamento dos equipamentos, representar diferentes condições operacionais e demonstrar a aplicação dos indicadores, das regras de diagnóstico e dos critérios de priorização de manutenção. A base foi desenvolvida de forma coerente com as características dos ativos monitorados, sem representar registros reais da Motiva:
 
 - uma rodovia **fictícia**, a SIM-101 (km 0 a 120);
 - **23 equipamentos**: 12 PMV, 4 CFTV, 3 Callbox, 2 SAT e 2 SCA;
