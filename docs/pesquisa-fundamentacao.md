@@ -95,7 +95,7 @@ Os indicadores deverão ser interpretados em conjunto. Uma ocorrência isolada n
 
 Estruturar um modelo padronizado de acompanhamento da condição dos ativos, utilizando dados técnicos, registros históricos e indicadores operacionais.
 
-O índice de saúde será uma representação consolidada da condição estimada do equipamento, sem substituir a análise individual dos indicadores e dos registros que justificam o resultado.
+Para o PMV, equipamento piloto do projeto, serão aplicados o índice de saúde, a análise de tendência, a avaliação de criticidade e a estimativa de risco, permitindo relacionar a condição técnica do equipamento ao seu impacto operacional.
 
 ---
 
