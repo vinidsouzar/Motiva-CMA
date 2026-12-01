@@ -17,7 +17,7 @@
 
 ---
 
-### <Identificação da Equipe/>
+### Identificação da Equipe
 
 <table width="100%" style="width:100%; min-width:100%;">
   <thead>
@@ -196,7 +196,7 @@ Os resultados das três frentes de pesquisa fundamentaram as principais decisõe
 - **Base de demonstração:** serão utilizados dados simulados, conforme as possibilidades estabelecidas nas orientações do desafio, permitindo representar diferentes condições operacionais e demonstrar o funcionamento dos indicadores e mecanismos de diagnóstico.
 
 <p align="justify">
-Essas decisões estabelecem a base metodológica do CMA: transformar dados técnicos e operacionais em informações estruturadas sobre a condição dos ativos, identificar comportamentos anormais, avaliar riscos e apoiar o planejamento das intervenções de manutenção. Os critérios, as referências e os resultados detalhados de cada frente de pesquisa estão documentados em <a href="docs/pesquisa-fundamentacao.md/">docs/pesquisa-fundamentacao.md</a>.
+Essas decisões estabelecem a base metodológica do CMA: transformar dados técnicos e operacionais em informações estruturadas sobre a condição dos ativos, identificar comportamentos anormais, avaliar riscos e apoiar o planejamento das intervenções de manutenção. Os critérios, as referências e os resultados detalhados de cada frente de pesquisa estão documentados em <a href="docs/pesquisa-fundamentacao.md">docs/pesquisa-fundamentacao.md</a>.
 </p>
 ---
 
