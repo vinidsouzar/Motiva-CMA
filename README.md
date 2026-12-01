@@ -99,7 +99,7 @@ A pesquisa analisou as funções operacionais dos equipamentos ITS e as referên
 ### 3.2. Monitoramento de condição e indicadores
 
 <p align="justify">
-Apresentar os resultados da pesquisa sobre monitoramento de condição, avaliação da saúde dos ativos, indicadores operacionais e qualidade dos dados.
+A pesquisa abordou métodos de monitoramento de condição, avaliação da saúde dos ativos, definição de indicadores operacionais e controle da qualidade dos dados utilizados no acompanhamento dos equipamentos.
 </p>
 
 **Principais resultados:**
