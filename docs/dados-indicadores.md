@@ -203,7 +203,8 @@ Essa abordagem permite consultar decisões anteriores e acompanhar a evolução 
 
 ## 6. Base de demonstração e dados simulados
 
-A equipe não possui acesso a dados reais dos equipamentos da Motiva. Por esse motivo, foi desenvolvida uma base simulada para demonstrar a aplicação da metodologia.
+
+A equipe adotou o uso de dados simulados, seguindo as possibilidades estabelecidas nas orientações do desafio. Essa escolha permite construir cenários controlados de funcionamento dos equipamentos, representar diferentes condições operacionais e demonstrar a aplicação dos indicadores, das regras de diagnóstico e dos critérios de priorização de manutenção. A base foi desenvolvida de forma coerente com as características dos ativos monitorados, sem representar registros reais da Motiva.
 
 A simulação considera:
 
