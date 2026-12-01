@@ -77,7 +77,7 @@ Esta seção apresenta os resultados das três frentes de pesquisa utilizadas pa
 ### 3.1. Referencial regulatório e equipamentos ITS
 
 <p align="justify">
-Apresentar os resultados da pesquisa sobre os equipamentos ITS, suas funções operacionais e as referências regulatórias aplicáveis ao contexto rodoviário.
+A pesquisa analisou as funções operacionais dos equipamentos ITS e as referências regulatórias relacionadas ao seu monitoramento no contexto das concessões rodoviárias.
 </p>
 
 **Principais resultados:**
