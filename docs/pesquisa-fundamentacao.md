@@ -188,13 +188,6 @@ Documento utilizado como referência brasileira para avaliação sistemática da
 **Fonte oficial — texto da resolução:**
 https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/tipo/resolucoes/resolucao-no-6-2025
 
-**3. DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES (DNIT).** Índice de Condição da Manutenção (ICM). Brasília, DF.
-
-Página institucional utilizada para compreender a finalidade do indicador, sua aplicação e as categorias de classificação da condição de manutenção.
-
-**Fonte oficial:**
-https://www.gov.br/dnit/pt-br/assuntos/infraestrutura-rodoviaria/icm
-
 ### 5.2. Documentação institucional da Motiva
 
 **4. MOTIVA RODOVIAS.** Serviços e atendimento ao usuário — CCR SPVias.
