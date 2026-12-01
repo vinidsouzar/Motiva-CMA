@@ -310,7 +310,7 @@ Os dados ficam em seis tabelas ligadas pelo identificador do equipamento:
 - `leituras`: uma por equipamento por dia;
 - `ocorrencias`: períodos de inatividade ou sem dados;
 - `manutencoes`: histórico de intervenções;
-- `resultados`: calculada pelo CMA, com índice, classe, risco, tendência, ação, regra e motivo.
+- `resultados`: registros calculados pelo CMA, com índice, classe, risco, tendência, ação, regra e motivo.
 
 Como os cinco tipos usam a mesma estrutura, um novo equipamento entra pelo mesmo cadastro, mudando apenas o tipo e as medidas de qualidade.
 
