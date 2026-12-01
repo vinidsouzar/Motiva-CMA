@@ -78,7 +78,7 @@ A utilização desses dados deverá considerar a origem, a frequência de atuali
 
 ### 2.2. Indicadores propostos
 
-Os indicadores abaixo constituem uma proposta metodológica do CMA. Seus critérios de cálculo, limites e pesos serão definidos nas próximas etapas do projeto.
+Os indicadores apresentados constituem a proposta metodológica do CMA. Seus critérios de cálculo, ponderações e parâmetros de interpretação foram definidos pela equipe e estão detalhados no documento [Dados e Indicadores](dados-indicadores.md). Esses critérios poderão ser revisados e calibrados conforme a evolução da solução e a disponibilidade de dados operacionais:
 
 | Indicador | Objetivo |
 |:---|:---|
