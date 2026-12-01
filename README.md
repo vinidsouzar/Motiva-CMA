@@ -83,16 +83,18 @@ Apresentar os resultados da pesquisa sobre os equipamentos ITS, suas funções o
 **Principais resultados:**
 
 - **Funções dos equipamentos:** a pesquisa identificou que as categorias ITS desempenham funções complementares na operação rodoviária: o CFTV permite o acompanhamento visual, o PMV transmite mensagens aos usuários, o SAT coleta informações do tráfego, o SCA monitora condições ambientais e meteorológicas e o Callbox permite a comunicação de emergência com o CCO.
+
 - **Referência regulatória:** a Resolução ANTT nº 6.000/2022, especialmente os artigos 179 a 186, apresenta disposições sobre monitoramento do tráfego, sensoriamento veicular, PMVs, sensoriamento meteorológico e CFTV.
+
 - **Requisitos aplicáveis:** os requisitos específicos devem considerar o contrato de concessão e o Programa de Exploração da Rodovia (PER), pois podem variar conforme a concessão. Para o Callbox, também foi considerada a documentação institucional da Motiva.
+
 - **Contribuição para o CMA:** os resultados permitiram identificar os aspectos operacionais que deverão ser acompanhados em cada categoria ITS e orientar a definição dos parâmetros de monitoramento.
 
-<p align="justify">
 **Opções de aprofundamento escolhidas:**
 
 - **PMV como equipamento piloto:** aprofundar o estudo dos parâmetros técnicos, da disponibilidade, da comunicação, das ocorrências e das condições de funcionamento do painel.
+
 - **Adaptação às demais categorias:** utilizar a estrutura desenvolvida para o PMV como referência para os outros equipamentos, respeitando suas particularidades técnicas e operacionais.
-</p>
 
 ### 3.2. Monitoramento de condição e indicadores
 
@@ -103,9 +105,13 @@ Apresentar os resultados da pesquisa sobre monitoramento de condição, avaliaç
 **Principais resultados:**
 
 - **Monitoramento de condição:** a ISO 17359:2018 apresenta diretrizes para estruturar programas de monitoramento, selecionar parâmetros e acompanhar alterações no comportamento dos equipamentos.
+
 - **Processamento e apresentação dos dados:** a ISO 13374-1:2003 orienta a organização do processamento, da comunicação e da apresentação das informações utilizadas em sistemas de monitoramento e diagnóstico.
+
 - **Indicadores de condição:** a pesquisa identificou a importância de combinar informações de disponibilidade, desempenho técnico, ocorrências e histórico de manutenção para avaliar a condição dos ativos.
+
 - **Qualidade das informações:** dados ausentes, inconsistentes ou desatualizados precisam ser identificados antes de serem utilizados nos cálculos e diagnósticos.
+
 - **Contribuição para o CMA:** esses resultados fundamentaram a proposta de um índice de saúde, indicadores operacionais e mecanismos de validação e acompanhamento histórico dos equipamentos.
 
 **Opções de aprofundamento escolhidas:**
