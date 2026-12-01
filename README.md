@@ -17,14 +17,34 @@
 
 ---
 
-## Identificação da equipe
+<h2>Identificação da equipe</h2>
 
-| **Integrante** | **Registro de Matrícula (RM)** |
-|:---|:---:|
-| Clara Mei Curvelo | 575975 |
-| Daniel Turatti | 574215 |
-| Vinicius de Souza Ramos | 575185 |
-| Gustavo Mathias | 575347 |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="70%">Integrante</th>
+      <th align="center" width="30%">RM</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Clara Mei Curvelo</td>
+      <td align="center">575975</td>
+    </tr>
+    <tr>
+      <td>Daniel Turatti</td>
+      <td align="center">574215</td>
+    </tr>
+    <tr>
+      <td>Vinicius de Souza Ramos</td>
+      <td align="center">575185</td>
+    </tr>
+    <tr>
+      <td>Gustavo Mathias</td>
+      <td align="center">575347</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
