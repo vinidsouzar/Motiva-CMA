@@ -150,14 +150,35 @@ Apresentar os resultados da pesquisa sobre arquitetura de sistemas, processament
 
 - **Evolução da análise computacional:** considerar técnicas de aprendizado de máquina em etapas futuras, condicionadas à disponibilidade de dados históricos reais, suficientes e confiáveis para treinamento e validação.
 
-### 3.4. Síntese da pesquisa
+### 3.4. Síntese da pesquisa e direcionamento do projeto
 
 <p align="justify">
-Relacionar os resultados das três frentes e apresentar como eles orientaram as decisões técnicas e funcionais do CMA.
+Os resultados das três frentes de pesquisa fundamentaram as principais decisões técnicas do Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA). A análise do referencial regulatório permitiu identificar as funções operacionais dos equipamentos ITS e os aspectos relevantes para seu acompanhamento. Os estudos sobre monitoramento de condição contribuíram para definir a utilização de indicadores, séries históricas e mecanismos de validação dos dados. Já a pesquisa sobre arquitetura computacional e diagnóstico orientou a organização do processamento e a aplicação de critérios técnicos para apoiar as decisões de manutenção.
 </p>
 
-**Documento complementar:** [`docs/pesquisa-fundamentacao.md`](docs/pesquisa-fundamentacao.md).
+**Decisões técnicas resultantes da pesquisa:**
 
+- **Escopo dos ativos:** o CMA contemplará cinco categorias de equipamentos ITS: CFTV, Painéis de Mensagens Variáveis (PMV), Sistemas de Análise de Tráfego (SAT), Sistemas de Controle Ambiental (SCA) e Callboxes.
+
+- **Equipamento piloto:** os PMVs foram definidos como piloto para aprofundar a modelagem dos dados, os indicadores, as regras de diagnóstico e os cenários de manutenção. A estrutura desenvolvida poderá servir de referência para as demais categorias.
+
+- **Monitoramento de condição:** a avaliação dos ativos será baseada na combinação de disponibilidade, desempenho técnico, ocorrências, histórico de manutenção e qualidade das informações.
+
+- **Índice de saúde:** foi proposta uma escala de 0 a 100 para representar a condição estimada dos equipamentos. O índice utiliza uma média geométrica ponderada de cinco dimensões: disponibilidade (30%), qualidade técnica (25%), alarmes (20%), manutenção (15%) e idade (10%).
+
+- **Análise histórica:** será utilizada uma janela de 30 dias para acompanhar tendências e identificar alterações no comportamento dos ativos, considerando também a atualidade e a consistência das leituras.
+
+- **Diagnóstico e priorização:** a classificação da condição será combinada com a criticidade operacional e o impacto potencial de uma falha. Essa abordagem permite diferenciar equipamentos que apresentam condições técnicas semelhantes, mas possuem consequências distintas em caso de indisponibilidade.
+
+- **Arquitetura computacional:** a solução será organizada em cinco camadas: aquisição, tratamento, modelagem, diagnóstico e decisão, separando as etapas de processamento e tornando os resultados rastreáveis.
+
+- **Abordagem de inteligência artificial:** a primeira versão utilizará regras técnicas e critérios explicáveis. Técnicas de aprendizado de máquina poderão ser incorporadas futuramente, desde que existam dados históricos reais, suficientes e confiáveis para treinamento e validação.
+
+- **Base de demonstração:** serão utilizados dados simulados, conforme as possibilidades estabelecidas nas orientações do desafio, permitindo representar diferentes condições operacionais e demonstrar o funcionamento dos indicadores e mecanismos de diagnóstico.
+
+<p align="justify">
+Essas decisões estabelecem a base metodológica do CMA: transformar dados técnicos e operacionais em informações estruturadas sobre a condição dos ativos, identificar comportamentos anormais, avaliar riscos e apoiar o planejamento das intervenções de manutenção. Os critérios, as referências e os resultados detalhados de cada frente de pesquisa estão documentados em <a href="docs/pesquisa-fundamentacao.md">docs/pesquisa-fundamentacao.md</a>.
+</p>
 ---
 
 ## 04. Dados e indicadores
