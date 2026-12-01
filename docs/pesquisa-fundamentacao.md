@@ -190,7 +190,7 @@ https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/tipo/resoluco
 
 ### 5.2. Documentação institucional da Motiva
 
-**4. MOTIVA RODOVIAS.** Serviços e atendimento ao usuário — CCR SPVias.
+**3. MOTIVA RODOVIAS.** Serviços e atendimento ao usuário — CCR SPVias.
 
 Página institucional consultada para compreender a aplicação dos telefones de emergência (Callbox), o registro de informações como quilômetro de origem e horário da ligação e a atuação do Centro de Controle Operacional (CCO).
 
@@ -199,21 +199,21 @@ https://rodovias.motiva.com.br/spvias/servicos/servicos-ccr/
 
 ### 5.3. Normas técnicas internacionais
 
-**5. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 17359:2018 — *Condition monitoring and diagnostics of machines — General guidelines*. Genebra, 2018.
+**4. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 17359:2018 — *Condition monitoring and diagnostics of machines — General guidelines*. Genebra, 2018.
 
 Norma utilizada como referência para a estruturação de programas de monitoramento de condição, seleção de parâmetros e acompanhamento do comportamento dos equipamentos.
 
 **Página oficial da norma:**
 https://www.iso.org/standard/71194.html
 
-**6. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13374-1:2003 — *Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines*. Genebra, 2003.
+**5. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13374-1:2003 — *Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines*. Genebra, 2003.
 
 Norma utilizada como referência para organização do processamento, comunicação e apresentação de informações em sistemas de monitoramento e diagnóstico.
 
 **Página oficial da norma:**
 https://www.iso.org/standard/21832.html
 
-**7. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13379-1:2025 — *Condition monitoring and diagnostics of machine systems — Data interpretation and diagnostics techniques — Part 1: General guidelines*. Genebra, 2025.
+**6. INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO).** ISO 13379-1:2025 — *Condition monitoring and diagnostics of machine systems — Data interpretation and diagnostics techniques — Part 1: General guidelines*. Genebra, 2025.
 
 Norma utilizada como referência para interpretação de dados, diagnóstico de sistemas monitorados e seleção de abordagens de diagnóstico.
 
@@ -222,7 +222,7 @@ https://www.iso.org/standard/88027.html
 
 ### 5.4. Documentação acadêmica do desafio
 
-**8. MOTIVA.** Material institucional e documentação do desafio apresentados à equipe durante o kick-off do FIAP Enterprise Challenge 2026.2. Material fornecido no contexto acadêmico do projeto.
+**7. MOTIVA.** Material institucional e documentação do desafio apresentados à equipe durante o kick-off do FIAP Enterprise Challenge 2026.2. Material fornecido no contexto acadêmico do projeto.
 
 Documento utilizado para contextualização do desafio, identificação das categorias de equipamentos ITS e compreensão das necessidades operacionais apresentadas à equipe.
 
