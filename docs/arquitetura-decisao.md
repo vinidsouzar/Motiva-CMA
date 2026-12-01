@@ -24,7 +24,7 @@ Há ainda dois blocos laterais:
 - **Aprendizagem com feedback:** o resultado de cada visita (confirmou o problema ou foi alarme falso) retorna ao CMA. O sistema pode sugerir ajustes nas regras, mas **só uma pessoa os aprova**.
 - **Evolução com IA (Sprints futuras):** aprendizado de máquina com histórico real, detecção estatística de anomalias, métricas de qualidade da imagem das câmeras e um assistente de consulta que resume e explica, sem decidir.
 
-**Como os dados entram.** Na Sprint 02, por arquivos CSV (carga e validação). Em uma versão futura, por integração direta com os sistemas da Motiva, em formato a descobrir com a empresa. Quais dados externos (como clima e tráfego) a Motiva disponibiliza.
+**Como os dados entram.** Na Sprint 02, por arquivos CSV (carga e validação). Em uma versão futura, por integração direta com os sistemas da Motiva, em formato a descobrir com a empresa. Os dados externos, como clima e tráfego, dependem do que a Motiva disponibilizar.
 
 ## 2. Como o CMA combina condição, risco e criticidade
 
@@ -33,7 +33,7 @@ O CMA parte de três informações sobre cada equipamento:
 | Informação | Pergunta que responde | Como é calculada |
 |---|---|---|
 | **Condição** | Em que estado ele está? | Índice de saúde (0–100), da Frente 2 |
-| **Criticidade** | O quanto importa se ele falhar? | Média ponderada de quatro aspectos (seção 3.1) |
+| **Criticidade** | O quanto importa se ele falhar? | Média ponderada de quatro aspectos (seção 3, Criticidade) |
 | **Tendência** | Para onde ele está indo? | Regressão linear (seção 4) |
 
 O **risco** combina condição e consequência:
@@ -140,7 +140,7 @@ O painel atende as três visualizações pedidas e acrescenta dois elementos de 
 
 ![Comparação dos índices](../diagramas/grafico_comparacao.png)
 
-**Sobre o mapa.** O esboço mostra um **mapa linear por quilômetro** porque os dados simulados não têm coordenadas. A versão final deve usar **latitude e longitude** do cadastro para o mapa georreferenciado. A informação nunca depende só da cor: cada status tem rótulo e forma ou textura.
+**Sobre o mapa.** O esboço mostra um **mapa linear por quilômetro** porque os dados simulados não têm coordenadas. A versão final deve usar **latitude e longitude** do cadastro para o mapa georreferenciado. A informação nunca depende só da cor: cada classe tem também rótulo, e cada tipo tem uma forma.
 
 ![Mapa linear](../diagramas/mapa_linear_km.png)
 
@@ -162,7 +162,7 @@ O raio de agrupamento e o número de viagens por semana dependem da logística r
 | Plano da semana | Agrupamento por trecho e capacidade | Não | Simples e explicável |
 | Calibrar regras com o resultado das visitas | Precisão por regra e validação em dados novos | Estatística supervisionada | Aprende com o feedback, com **aprovação humana** |
 | Comportamento fora do padrão | Detecção de anomalias (z-score, depois Isolation Forest) | **Sprint futura** | Onde regras fixas não enxergam |
-| Qualidade da imagem do CFTV | Análise de imagem | **Sprint futura** | viável, a testar |
+| Qualidade da imagem do CFTV | Análise de imagem | **Sprint futura** | Viável, mas ainda precisa ser testada |
 | Resumir e explicar ocorrências | Assistente de linguagem com limites | **Sprint futura** | Resume e explica; **não decide** |
 | Prever falhas por aprendizado de máquina | — | **Não agora** | Exige histórico real de falhas rotulado; não temos dados reais |
 
