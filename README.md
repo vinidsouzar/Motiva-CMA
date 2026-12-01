@@ -138,348 +138,358 @@ Relacionar os resultados das três frentes e apresentar como eles orientaram as 
 
 ---
 
-<h2>04. Dados e indicadores</h2>
+## 04. Dados e indicadores
 
-</div>
-
-<p align="justify">
 Esta seção apresenta os dados necessários para acompanhar as condições operacionais dos equipamentos, identificar alterações de comportamento e gerar indicadores para apoiar as decisões de manutenção.
-</p>
 
 ### 4.1. Estrutura comum de dados
 
-<p align="justify">
-Descrever a estrutura de dados compartilhada pelas cinco categorias de equipamentos.
-</p>
+Os cinco equipamentos compartilham a mesma estrutura de dados. Mudam apenas as medidas de qualidade técnica, que dependem do componente monitorado de cada um (seção 4.2).
 
 | Grupo de informações | Dados previstos |
 |:---|:---|
-| Identificação | Código do ativo, categoria, fabricante e modelo. |
-| Instalação | Data de instalação e informações de identificação. |
-| Localização | Rodovia, trecho, quilômetro e coordenadas geográficas. |
+| Identificação | Código do ativo, tipo de equipamento e componente monitorado. |
+| Instalação | Data de instalação, usada para calcular a idade. |
+| Localização | Rodovia, quilômetro, sentido, trecho e coordenadas geográficas (latitude e longitude). |
 | Criticidade | Função de segurança, volume de tráfego, local de risco e redundância. |
-| Monitoramento | Leituras técnicas, estado operacional, alarmes e disponibilidade. |
-| Histórico | Ocorrências, falhas, intervenções e registros de manutenção. |
-| Qualidade dos dados | Última comunicação, completude e índice de confiança das informações. |
+| Monitoramento | Leituras diárias de disponibilidade, qualidade técnica, alarmes leves e graves e temperatura. |
+| Histórico | Ocorrências (períodos de inatividade ou sem dados) e manutenções preventivas e corretivas. |
+| Resultados do CMA | Índice de saúde, classe, criticidade, risco, tendência, ação recomendada, regra aplicada e motivo. |
+| Qualidade dos dados | Origem e qualidade de cada leitura, a incluir no cadastro na Sprint 02. Dias sem leitura são identificados a partir da série de leituras. |
+
+Dados de fabricante e modelo, quando a Motiva os disponibilizar, podem ser acrescentados ao cadastro sem alterar o restante da estrutura.
 
 ### 4.2. Dados específicos por equipamento
 
-<p align="justify">
-Apresentar os dados e as variáveis específicas utilizados no monitoramento de cada categoria.
-</p>
+Cada tipo tem **um componente principal monitorado**. A lista de medidas é uma proposta da equipe, e a Motiva precisa confirmar quais delas existem de fato.
 
-| Equipamento | Dados e variáveis monitoradas |
-|:---|:---|
-| CFTV | [Preencher.] |
-| PMV | [Preencher.] |
-| SAT | [Preencher.] |
-| SCA | [Preencher.] |
-| CALLBOX | [Preencher.] |
+| Equipamento | Componente monitorado | Dados e variáveis monitoradas |
+|:---|:---|:---|
+| CFTV | Câmera PTZ | Status, qualidade da imagem, comandos de movimentação atendidos e imagem chegando ao centro de controle. |
+| PMV | Painel de LED e controlador | Status, parte do painel funcionando, mensagem exibida igual à enviada, temperatura, alarmes e comunicação com o controlador. |
+| SAT | Sensores e radares de tráfego | Leituras válidas, consistência dos dados e falhas de coleta. |
+| SCA | Sensores da estação meteorológica | Leituras dentro de uma faixa plausível, sensor travado em valor fixo e envio das medições. |
+| CALLBOX | Terminal de emergência e módulo de comunicação | Terminal operante, teste de chamada, disponibilidade e comunicação. |
 
-### 4.3. Detalhamento do equipamento piloto — PMV
+### 4.3. Detalhamento do equipamento piloto: PMV
 
-<p align="justify">
-Apresentar o modelo de dados específico do PMV, incluindo suas variáveis técnicas, informações de comunicação, condições operacionais e histórico de ocorrências.
-</p>
+O PMV é o equipamento piloto. Cenários, indicadores, regras e demonstração são detalhados nele, e os outros quatro usam o mesmo modelo.
+
+- **Componente monitorado:** painel de LED e seu controlador.
+- **Falhas possíveis:** módulos de LED apagados, mensagem ilegível ou diferente da enviada, controlador sem resposta e perda de comunicação.
+- **Como identificar:** status, parte do painel funcionando, mensagem exibida, temperatura e alarmes.
+- **Impacto de uma indisponibilidade:** condutores sem aviso de neblina, acidente ou obra.
+- **Dados simulados:** 12 dos 23 equipamentos simulados são PMV. Os exemplos de cálculo usam o PMV-003 (normal), o PMV-004 (em atenção) e o PMV-006 (crítico).
 
 ### 4.4. Indicadores de acompanhamento
 
-<p align="justify">
-Apresentar os indicadores utilizados para avaliar a condição dos equipamentos e apoiar as decisões do CMA.
-</p>
-
 | Indicador | Finalidade | Metodologia |
 |:---|:---|:---|
-| Índice de saúde | Representar a condição operacional do ativo. | [Preencher.] |
-| Tendência de degradação | Acompanhar a evolução da condição ao longo do tempo. | [Preencher.] |
-| Criticidade | Representar a importância operacional do equipamento. | [Preencher.] |
-| Risco operacional | Avaliar a possibilidade e o impacto de uma falha. | [Preencher.] |
-| Confiança dos dados | Representar a qualidade e a confiabilidade das informações. | [Preencher.] |
-| Disponibilidade de comunicação | Acompanhar a continuidade do envio de informações. | [Preencher.] |
+| Índice de saúde | Representar a condição operacional do ativo. | Nota de 0 a 100, calculada por média geométrica ponderada de cinco notas: disponibilidade (30%), qualidade técnica (25%), alarmes (20%), manutenção (15%) e idade (10%). |
+| Tendência de degradação | Acompanhar a evolução da condição ao longo do tempo. | Regressão linear do índice nos últimos 30 dias. Gera a inclinação, o R² e os dias até o equipamento ficar crítico. |
+| Criticidade | Representar a importância operacional do equipamento. | Nota de 1 a 5, por média ponderada de função de segurança (35%), tráfego (25%), local de risco (25%) e redundância (15%). |
+| Risco operacional | Avaliar a possibilidade e o impacto de uma falha. | `risco = (100 − índice de saúde) × criticidade`. |
+| Confiança dos dados | Representar a qualidade e a confiabilidade das informações. | Registro da origem e da qualidade de cada leitura, previsto para a Sprint 02. A fórmula será definida com a equipe. |
+| Disponibilidade de comunicação | Acompanhar a continuidade do envio de informações. | Média da disponibilidade diária dos últimos 30 dias, em que o dia sem leitura conta como zero. Dois dias sem leitura tornam o equipamento inativo. |
+
+Os pesos, as curvas e os limites são hipóteses da equipe. Foram definidos para demonstrar o método e serão calibrados com dados reais da Motiva.
 
 ### 4.5. Histórico e qualidade das informações
 
-<p align="justify">
-Descrever como serão armazenadas as leituras ao longo do tempo, identificadas interrupções de comunicação e avaliadas a atualidade, a completude e a confiabilidade dos dados.
-</p>
+- Cada equipamento tem uma **leitura por dia**, e essa série alimenta o índice e a tendência.
+- A **janela de análise** é de 30 dias. Depois de uma manutenção, só valem as leituras novas, porque o equipamento passou a ser outro.
+- **Dia sem leitura** conta como zero na disponibilidade. Com dois dias seguidos sem leitura, o equipamento é tratado como **inativo**, mesmo sem alarme. É a chamada falha silenciosa.
+- Antes do cálculo, o CMA valida formato, faixas de valor, duplicados e campos ausentes. Registros inválidos voltam para correção.
+- Nenhum dado é sobrescrito. A tabela de resultados guarda cada decisão com a regra e o motivo.
 
 ### 4.6. Dados simulados
 
-<p align="justify">
-Para a demonstração da proposta, serão utilizados dados simulados, identificados como tais e elaborados dentro dos limites estabelecidos pelo desafio.
-</p>
+A equipe não tem acesso a dados reais da Motiva. Para demonstrar a proposta, foram simulados, de forma coerente com o funcionamento dos equipamentos:
+
+- uma rodovia **fictícia**, a SIM-101 (km 0 a 120);
+- **23 equipamentos**: 12 PMV, 4 CFTV, 3 Callbox, 2 SAT e 2 SCA;
+- **90 dias** de leituras (01/09 a 29/11/2026), com **2.065 leituras**;
+- perfis diferentes (normal, degradação lenta, crítico, falha súbita e silencioso) para testar o índice em situações distintas.
+
+Todos os números apresentados neste documento vêm dessa simulação. Eles mostram o comportamento do método e não representam o desempenho de nenhum equipamento real.
 
 **Documento complementar:** [`docs/dados-indicadores.md`](docs/dados-indicadores.md).
 
 ---
 
-<h2>05. Arquitetura do CMA</h2>
+## 05. Arquitetura do CMA
 
-</div>
-
-<p align="justify">
 Esta seção apresenta a organização dos componentes da solução e o fluxo de informações desde a aquisição dos dados até a geração de diagnósticos e recomendações de manutenção.
-</p>
 
 ### 5.1. Visão geral da arquitetura
 
 ![Arquitetura geral do CMA](diagramas/arquitetura.png)
 
-<p align="justify">
-Descrever as camadas da arquitetura, suas responsabilidades e a comunicação entre os componentes.
-</p>
+O CMA segue as cinco camadas propostas no desafio. Cada uma recebe o resultado da anterior, e o painel mostra o que a última decide.
+
+| Camada | Responsabilidade |
+|:---|:---|
+| 1. Aquisição | Recebe os dados dos equipamentos, dos sistemas da operação (cadastro, alarmes, ocorrências e ordens de serviço) e, se a Motiva disponibilizar, dados externos como clima e tráfego. |
+| 2. Tratamento | Valida formato, faixas e campos ausentes, identifica duplicidades e valores atípicos, registra origem e qualidade do dado e guarda o histórico. |
+| 3. Modelagem | Calcula os cinco indicadores, converte cada um em nota por curvas, estima a tendência e detecta, por regra, o equipamento que parou de reportar. |
+| 4. Diagnóstico | Calcula o índice de saúde de 0 a 100, classifica o equipamento e estima o risco pela condição e pela tendência. |
+| 5. Decisão | Combina condição, tendência e criticidade em regras, monta a fila priorizada, explica cada decisão e organiza o plano de trabalho. |
+
+Há ainda um ciclo de **aprendizagem com o resultado das visitas**, em que ajustes nas regras só valem com aprovação de uma pessoa, e uma linha de **evolução com inteligência artificial** para sprints futuras.
 
 ### 5.2. Modelo de dados
 
 ![Modelo de dados do CMA](diagramas/modelo_dados.png)
 
-<p align="justify">
-Explicar como os dados dos cinco equipamentos serão organizados, relacionados e armazenados.
-</p>
+Os dados ficam em seis tabelas ligadas pelo identificador do equipamento:
+
+- `ativos`: um registro por equipamento, com tipo, localização, instalação e criticidade;
+- `parametros`: um registro por tipo, com vida útil, intervalo de manutenção, função de segurança, pesos e curvas;
+- `leituras`: uma por equipamento por dia;
+- `ocorrencias`: períodos de inatividade ou sem dados;
+- `manutencoes`: histórico de intervenções;
+- `resultados`: calculada pelo CMA, com índice, classe, risco, tendência, ação, regra e motivo.
+
+Como os cinco tipos usam a mesma estrutura, um novo equipamento entra pelo mesmo cadastro, mudando apenas o tipo e as medidas de qualidade.
 
 ### 5.3. Fluxo de processamento e decisão
 
-<p align="justify">
-Descrever as etapas de aquisição, tratamento, validação, análise, diagnóstico e apresentação das informações.
-</p>
+Para cada equipamento, o CMA segue estas etapas:
+
+1. **Aquisição:** lê o cadastro e as leituras dos últimos 30 dias.
+2. **Tratamento:** confere se os dados são válidos. Se não forem, registra o erro e pede correção.
+3. **Observação:** se houve manutenção recente e há poucas leituras novas, o equipamento fica em observação.
+4. **Modelagem:** verifica se há dois dias ou mais sem leitura e calcula as cinco notas.
+5. **Diagnóstico:** calcula o índice de saúde, limita a 39 se o equipamento estiver inativo e classifica.
+6. **Decisão:** calcula a tendência e a criticidade, aplica as regras e gera a ação com a justificativa.
+7. **Apresentação:** o painel mostra o resultado, e o plano de trabalho agrupa as visitas.
+
+O fluxo completo da classificação está na seção 6.3.
 
 ### 5.4. Componentes e tecnologias
 
-<p align="justify">
-Apresentar os componentes computacionais previstos, suas funções e as tecnologias selecionadas, justificando as escolhas.
-</p>
+Para a Sprint 02, a equipe propõe a escolha inicial abaixo. Ela pode mudar conforme o enunciado da sprint e o ritmo do grupo.
+
+| Componente | Tecnologia proposta | Justificativa |
+|:---|:---|:---|
+| Cálculo, regras e tendência | Python | Linguagem adequada para cálculo e análise de dados. |
+| Banco de dados | SQLite | Não precisa de servidor e atende o volume simulado de 2.065 leituras. |
+| Painel | Python com biblioteca de gráficos, ou aplicação web | Atende as três visões pedidas. A escolha depende do tempo da sprint. |
+| Mapa georreferenciado | Biblioteca de mapas | Usa a latitude e a longitude do cadastro. |
+| Anomalias (futuro) | scikit-learn | Biblioteca de aprendizado de máquina para evolução posterior. |
 
 **Documento complementar:** [`docs/arquitetura-decisao.md`](docs/arquitetura-decisao.md).
 
 ---
 
-<h2>06. Diagnóstico, classificação e priorização de manutenção</h2>
+## 06. Diagnóstico, classificação e priorização de manutenção
 
-</div>
-
-<p align="justify">
 Esta seção descreve os critérios utilizados pelo CMA para avaliar a condição dos equipamentos, identificar anomalias e recomendar ações de manutenção.
-</p>
 
 ### 6.1. Índice de saúde dos ativos
 
-<p align="justify">
-O CMA propõe um índice de saúde de 0 a 100 para representar a condição operacional dos equipamentos. A metodologia de cálculo, os indicadores considerados, os pesos e as faixas de classificação deverão ser detalhados nesta seção. Trata-se de uma proposta metodológica do projeto.
-</p>
+O índice de saúde vai de 0 a 100. Cada indicador medido vira uma **nota de 0 a 100** por uma curva, e as cinco notas são combinadas por **média geométrica ponderada**:
 
-![Curvas de pontuação](diagramas/curvas_pontuação.png)
+```
+HI = nota_disp^0,30 × nota_qual^0,25 × nota_alarmes^0,20 × nota_manut^0,15 × nota_idade^0,10
+```
+
+Na média comum, uma nota muito ruim é compensada pelas boas. Na geométrica, as notas se multiplicam, e uma nota baixa puxa o resultado para baixo de verdade. Isso evita que um equipamento com um problema sério pareça saudável. No PMV-004, por exemplo, a manutenção atrasada (nota 36,3) fica escondida na média comum (68,5, quase normal) e aparece na geométrica (65,1, em atenção).
+
+![Curvas de pontuação](diagramas/curvas_pontuacao.png)
+
+Trata-se de uma proposta metodológica do projeto. Os pontos das curvas, a vida útil e o intervalo de manutenção por tipo são hipóteses a calibrar com dados reais.
 
 ### 6.2. Regras de diagnóstico
 
-<p align="justify">
-Apresentar as regras técnicas utilizadas para identificar falhas, degradação, comportamentos anormais e interrupções de comunicação.
-</p>
+O CMA identifica três situações principais:
+
+- **Degradação gradual:** o índice cai ao longo dos dias. É detectada pela regressão linear dos últimos 30 dias, que só é usada com R² de pelo menos 0,5 e com no mínimo 7 pontos.
+- **Falha silenciosa:** o equipamento para de reportar e não gera alarme. Com dois dias sem leitura, ele é considerado inativo e o índice é limitado a 39.
+- **Condição crítica:** índice abaixo de 40, mesmo que a tendência seja estável.
+
+A regressão descreve degradação gradual. **Falhas súbitas não são previstas**, e o CMA busca apenas reduzir o tempo de reparo.
 
 ### 6.3. Classificação e criticidade
 
-<p align="justify">
-Descrever os critérios de classificação dos ativos, considerando sua função operacional, o tráfego do trecho, a localização, os pontos de risco e a existência de redundância.
-</p>
+| Índice de saúde | Classe |
+|:---|:---|
+| 70 ou mais | Normal |
+| 40 a 69 | Atenção |
+| Abaixo de 40 | Crítica |
 
-![Fluxograma de classificação](diagramas/fluxograma_classificação.png)
+![Fluxograma de classificação](diagramas/fluxograma_classificacao.png)
+
+A **criticidade** vai de 1 a 5 e mede o quanto importa se o equipamento falhar:
+
+| Aspecto | Peso | Origem do dado |
+|:---|:---|:---|
+| Função de segurança | 35% | Tipo do equipamento |
+| Tráfego do trecho | 25% | Cadastro |
+| Local de risco | 25% | Cadastro (serra, ponte, neblina) |
+| Redundância | 15% | Cadastro (existe outro equipamento que cobre?) |
+
+Níveis: **alta** a partir de 3,8, **média** a partir de 3,0 e **baixa** abaixo disso. Os pesos e os limites são hipóteses da equipe.
 
 ### 6.4. Matriz de decisão
 
-<p align="justify">
-Apresentar como os indicadores de saúde, criticidade e risco serão combinados para orientar as recomendações de manutenção.
-</p>
+O **risco** combina condição e consequência: `risco = (100 − índice de saúde) × criticidade`. As regras abaixo usam a condição, a criticidade e a tendência. **A primeira regra verdadeira vence.**
 
-![Matriz de decisão](diagramas/matriz_decisão.png)
+![Matriz de decisão](diagramas/matriz_decisao.png)
 
-| Condição identificada | Ação recomendada |
-|:---|:---|
-| [Condição definida pelas regras.] | Monitorar. |
-| [Condição definida pelas regras.] | Inspecionar. |
-| [Condição definida pelas regras.] | Programar manutenção. |
-| [Condição definida pelas regras.] | Priorizar atendimento. |
+| Condição identificada | Regra | Ação recomendada |
+|:---|:---|:---|
+| Normal e estável | R9 | Monitorar. |
+| Manutenção recente e poucas leituras novas | R0 | Monitorar (em observação). |
+| Atenção, ou normal com queda acentuada e confiável | R7, R8 | Inspecionar. |
+| Atenção e criticidade alta; atenção que deve ficar crítica em até 30 dias; crítica e criticidade baixa | R5, R6, R4 | Programar manutenção. |
+| Inativo e criticidade alta; crítica e criticidade média ou alta; inoperância próxima do limite do contrato | R1, R3, R2 | Priorizar atendimento. |
+
+O limite de inoperância da R2 (80% do limite contratual, ilustrado com 5 dias) e a queda acentuada da R8 (−0,5 ponto por dia, com R² ≥ 0,5) são valores da equipe, configuráveis.
 
 ### 6.5. Justificativa das recomendações
 
-<p align="justify">
-Explicar como cada recomendação será acompanhada de uma justificativa, apresentando os indicadores, as condições identificadas e os critérios que influenciaram a decisão.
-</p>
+Cada ação é registrada com a **regra** que a gerou e o **motivo**, o que garante rastreabilidade. Exemplos do dia 90 da simulação (dados fictícios):
+
+| Equipamento | Índice | Criticidade | Ação | Regra | Por quê |
+|:---|:---|:---|:---|:---|:---|
+| PMV-003 | 94,9 (normal) | Alta | Monitorar | R9 | Normal e estável |
+| PMV-004 | 65,1 (atenção) | Alta | Programar manutenção | R5 | Em atenção e criticidade alta |
+| PMV-006 | 30,7 (crítica) | Alta | Priorizar atendimento | R3 | Condição crítica e criticidade média ou alta |
+| CALLBOX-002 | 21,2 (crítica) | Alta | Priorizar atendimento | R1 | Inativo e criticidade alta |
+| PMV-012 | 39,0 (crítica) | Média | Priorizar atendimento | R2 | Parou de reportar, perto do limite de inoperância |
 
 ### 6.6. Planejamento das intervenções
 
-<p align="justify">
-Descrever o planejamento semanal das atividades de manutenção, o agrupamento de equipamentos localizados no mesmo trecho e a organização das visitas técnicas.
-</p>
+Uma lista ordenada por risco ainda não é uma decisão, porque a equipe de campo faz poucas viagens por semana. Por isso o CMA propõe transformar a fila de prioridades em um **plano de trabalho semanal**:
 
-<p align="justify">
-Apresentar como serão considerados o custo de esperar, os equipamentos que deixam de reportar informações e o histórico e contexto das ordens de serviço.
-</p>
+- o item mais importante define o destino, e equipamentos do mesmo trecho (por exemplo, num raio de 10 km) aproveitam a mesma viagem;
+- o que não couber na semana fica adiado, com o **custo de esperar**: pela tendência, em quantos dias o equipamento deve ficar crítico (no PMV-004, cerca de 31 dias);
+- equipamentos que deixam de reportar entram na fila pela regra de inatividade;
+- cada ordem de serviço guarda histórico e contexto.
+
+O raio de agrupamento e o número de viagens por semana dependem da logística real e serão calibrados.
+
+**Documentos complementares:** [`docs/dados-indicadores.md`](docs/dados-indicadores.md) e [`docs/arquitetura-decisao.md`](docs/arquitetura-decisao.md).
 
 ---
 
-<h2>07. Funcionalidades e visualizações do painel operacional</h2>
+## 07. Funcionalidades e visualizações do painel operacional
 
-</div>
-
-<p align="justify">
 Esta seção apresenta as funcionalidades e visualizações previstas para o painel do CMA, destinado a consolidar informações sobre os ativos e apoiar o acompanhamento da operação e das atividades de manutenção.
-</p>
 
 ### 7.1. Visão geral dos ativos
 
-<p align="justify">
-Descrever os indicadores gerais, a situação dos equipamentos monitorados, os alertas e as informações de acompanhamento.
-</p>
+No topo do painel ficam os indicadores gerais: total de equipamentos, quantos estão normais, em atenção e críticos, e o índice médio. No exemplo simulado do dia 90: 23 equipamentos, 16 normais, 3 em atenção e 4 críticos. Abaixo, a **fila de prioridades** mostra, para cada equipamento, a ação recomendada e a regra que decidiu.
 
 ### 7.2. Visualização de tendências
 
-<p align="justify">
-Explicar como o painel apresentará a evolução dos índices de saúde e a tendência de degradação dos equipamentos.
-</p>
+O gráfico mostra a evolução do índice de saúde de equipamentos selecionados, com as linhas dos limites 70 e 40 e a reta de projeção. Permite ver quem está caindo e quando deve cruzar o limite. A imagem mostra três cenários simulados: PMV-003 (estável), PMV-004 (degradação lenta) e PMV-006 (crítico).
 
-![Gráfico de cenários](diagramas/gráfico_cenários.png)
+![Gráfico de cenários](diagramas/grafico_cenarios.png)
 
 ### 7.3. Comparação dos índices de saúde
 
-<p align="justify">
-Descrever como será realizada a comparação das condições dos equipamentos e como serão identificados os ativos que demandam maior atenção.
-</p>
+Barras com o índice de todos os equipamentos, com os limites 70 e 40 e a ação recomendada. Servem para comparar os equipamentos e decidir onde agir primeiro.
 
-![Gráfico de comparação](diagramas/gráfico_comparação.png)
+![Gráfico de comparação](diagramas/grafico_comparacao.png)
 
 ### 7.4. Mapa georreferenciado
 
-<p align="justify">
-Explicar como os equipamentos serão representados geograficamente, considerando rodovia, trecho e quilômetro, permitindo identificar ativos críticos e apoiar o planejamento das intervenções.
-</p>
+O mapa mostra a posição de cada equipamento, com cor e rótulo pela classe, forma pelo tipo e tamanho pela criticidade. O esboço abaixo é um **mapa linear por quilômetro**, porque os dados simulados não têm coordenadas. A versão final deve usar a **latitude e a longitude** do cadastro. A informação nunca depende só da cor: cada classe tem também rótulo.
 
-![Mapa linear por quilômetro](diagramas/mapa_linear_%20km.png)
+![Mapa linear por quilômetro](diagramas/mapa_linear_km.png)
 
 ### 7.5. Protótipo do painel operacional
 
-![Protótipo do painel operacional](diagramas/painel_protótipo.png)
+![Protótipo do painel operacional](diagramas/painel_prototipo.png)
 
-<p align="justify">
-Descrever os elementos visuais, as funcionalidades e as informações que estarão disponíveis ao usuário.
-</p>
+Esboço com dados simulados da rodovia fictícia SIM-101. Reúne os indicadores gerais, a tendência, os equipamentos de maior risco, o mapa linear e a fila de prioridades. Não é o produto final.
 
 ### 7.6. Integração das visualizações
 
-<p align="justify">
-Explicar como as três visualizações principais — tendência, comparação dos índices e mapa — se complementam para apoiar a tomada de decisão.
-</p>
+As três visualizações respondem a perguntas diferentes e se completam. A **comparação** mostra onde agir primeiro. A **tendência** mostra para onde cada equipamento está indo e em quanto tempo cruza o limite. O **mapa** mostra onde os problemas se concentram, e isso permite agrupar as visitas. A fila de prioridades liga as três à ação recomendada.
 
 ---
 
-<h2>08. Análise computacional e inteligência artificial</h2>
+## 08. Análise computacional e inteligência artificial
 
-</div>
-
-<p align="justify">
-Esta seção apresenta o papel do processamento computacional, das regras de diagnóstico e das técnicas de inteligência artificial na proposta do CMA.
-</p>
+Esta seção apresenta o papel do processamento computacional, das regras de diagnóstico e das técnicas de inteligência artificial na proposta do CMA. O princípio adotado é **não usar IA apenas para parecer inovador**: cada técnica entra onde resolve um problema que uma regra simples não resolve.
 
 ### 8.1. Processamento e análise dos dados
 
-<p align="justify">
-Descrever como as informações recebidas serão validadas, tratadas, organizadas e analisadas.
-</p>
+As leituras passam por validação (formato, faixas, duplicados e ausentes) e são organizadas por equipamento em ordem de tempo. Sobre elas, o CMA calcula indicadores, notas, índice de saúde e tendência. Os algoritmos usam estruturas simples: dicionários indexados pelo identificador, listas ordenadas por dia e por quilômetro, busca binária para achar equipamentos de um trecho e ordenação por risco para montar a fila.
 
 ### 8.2. Diagnóstico baseado em regras
 
-<p align="justify">
-Apresentar como as regras técnicas serão utilizadas para identificar condições anormais, classificar os equipamentos e gerar recomendações justificadas.
-</p>
+Índice de saúde, classificação e ação recomendada usam média geométrica e as regras R0 a R9. São simples, explicáveis e auditáveis: cada decisão mostra a regra e o motivo. O equipamento que para de reportar é detectado por contagem de dias sem leitura, sem necessidade de IA.
 
 ### 8.3. Detecção de comportamentos fora do padrão
 
-<p align="justify">
-Descrever como serão identificadas alterações relevantes nas leituras, tendências de degradação e interrupções de comunicação.
-</p>
+Na versão atual, a degradação é detectada por regressão linear e a falha silenciosa por contagem de dias sem leitura. Em sprints futuras, a detecção estatística de anomalias (começando por z-score e, depois, Isolation Forest) pode complementar as regras onde elas não enxergam.
 
 ### 8.4. Aplicação de Machine Learning
 
-<p align="justify">
 A utilização de modelos de Machine Learning dependerá da disponibilidade de dados reais, representativos e confiáveis, especialmente registros de falhas e intervenções que permitam o treinamento e a validação dos modelos.
-</p>
 
-<p align="justify">
 Até que exista uma base adequada, a proposta utilizará regras técnicas e métodos de análise de comportamento, sem apresentar modelos de aprendizado de máquina como funcionalidades já implementadas.
-</p>
 
-<p align="justify">
-Descrever as possibilidades futuras de aplicação, os dados necessários e as condições para adoção dessas técnicas.
-</p>
+Possibilidades futuras, com os dados que exigem:
+
+| Aplicação | Dados necessários |
+|:---|:---|
+| Previsão de falhas | Histórico real de falhas rotulado, fornecido pela Motiva |
+| Detecção de anomalias | Séries longas de leituras reais |
+| Calibração das regras | Resultado das visitas (problema confirmado ou alarme falso) |
+| Qualidade da imagem das câmeras | Métricas de imagem (as imagens não são guardadas, por causa da LGPD) |
+| Assistente de consulta | Histórico de ocorrências; resume e explica, sem decidir |
 
 ### 8.5. Participação humana na tomada de decisão
 
-<p align="justify">
-Explicar como as recomendações serão apresentadas aos responsáveis pela manutenção e como a validação humana será considerada nas decisões operacionais.
-</p>
+O CMA recomenda, e uma pessoa decide. O resultado de cada visita (o problema se confirmou ou foi alarme falso) retorna ao sistema e mede a precisão de cada regra. O sistema pode sugerir ajustes, mas **só uma pessoa os aprova**. O assistente de consulta, se for implementado, resume e explica ocorrências sem tomar decisões.
 
 ---
 
-<h2>09. Planejamento da Sprint 2</h2>
+## 09. Planejamento da Sprint 2
 
-</div>
-
-<p align="justify">
 Esta seção apresenta o planejamento da próxima sprint, considerando a evolução da pesquisa e documentação para o desenvolvimento progressivo dos componentes do CMA.
-</p>
 
 ### 9.1. Objetivos da sprint
 
-<p align="justify">
-Descrever os objetivos técnicos e funcionais definidos para a próxima etapa.
-</p>
+Transformar a proposta em um protótipo funcional: carregar e validar os dados dos cinco equipamentos, calcular índice, classe, criticidade e tendência, aplicar as regras de decisão com justificativa e apresentar o resultado no painel operacional.
 
 ### 9.2. Funcionalidades previstas
 
 | Funcionalidade | Descrição | Prioridade |
 |:---|:---|:---|
-| Estrutura de dados | [Preencher.] | [Definir.] |
-| Cadastro de ativos | [Preencher.] | [Definir.] |
-| Processamento de indicadores | [Preencher.] | [Definir.] |
-| Diagnóstico baseado em regras | [Preencher.] | [Definir.] |
-| Painel operacional | [Preencher.] | [Definir.] |
-| Visualização geográfica | [Preencher.] | [Definir.] |
+| Estrutura de dados | Banco com as seis tabelas, carga dos dados simulados e validação de formato, faixas, duplicados e ausentes. | Alta |
+| Cadastro de ativos | Cadastro comum com os campos decididos: componente monitorado, trecho, latitude e longitude, criticidade, data de instalação e origem do dado. | Alta |
+| Processamento de indicadores | Indicadores, índice de saúde, classe, criticidade e tendência, com testes. | Alta |
+| Diagnóstico baseado em regras | Regras R0 a R9 com justificativa e registro de cada decisão. | Alta |
+| Painel operacional | Tendência, comparação dos índices, mapa, fila de prioridades e plano da semana. | Alta |
+| Visualização geográfica | Mapa com a posição real dos equipamentos, por latitude e longitude. | Média |
 
 ### 9.3. Sequência de desenvolvimento
 
-1. [Descrever a primeira etapa.]
-2. [Descrever a segunda etapa.]
-3. [Descrever a terceira etapa.]
-4. [Descrever a integração e validação dos componentes.]
-5. [Descrever a preparação da demonstração.]
+1. **Validar as hipóteses:** revisar pesos, curvas, limites, vida útil e raio de agrupamento.
+2. **Estrutura e carga dos dados:** banco, cadastro e validação.
+3. **Núcleo de cálculo e regras:** indicadores, índice de saúde, tendência, criticidade e regras R0 a R9.
+4. **Painel e plano de trabalho:** visões de tendência, comparação e mapa, fila de prioridades e plano da semana, com integração e validação dos componentes.
+5. **Demonstração:** preparação com os cenários do PMV e dos demais equipamentos. Se houver tempo, entram o registro do resultado da visita e o ciclo de aprendizagem.
 
 ### 9.4. Tecnologias selecionadas
 
 | Tecnologia | Aplicação no CMA | Justificativa |
 |:---|:---|:---|
-| [Tecnologia.] | [Aplicação.] | [Justificativa.] |
-| [Tecnologia.] | [Aplicação.] | [Justificativa.] |
-| [Tecnologia.] | [Aplicação.] | [Justificativa.] |
+| Python | Cálculo, regras, tendência e testes | Adequada para cálculo e análise de dados. |
+| SQLite | Banco de dados | Sem servidor, suficiente para o volume simulado. |
+| Biblioteca de gráficos ou aplicação web | Painel operacional | Atende as três visões pedidas. |
+| Biblioteca de mapas | Mapa georreferenciado | Usa latitude e longitude. |
+
+A escolha é inicial e pode mudar conforme o enunciado da Sprint 2.
 
 ### 9.5. Entregas esperadas
 
-<p align="justify">
-Descrever os resultados, componentes e funcionalidades esperados ao final da Sprint 2.
-</p>
+Ao final da Sprint 2: dados carregados e validados, índice de saúde e tendência calculados para os cinco equipamentos, ações recomendadas com regra e justificativa, painel com as três visões e plano da semana. Ficam para depois: análise de qualidade de imagem, assistente de consulta, aprendizado de máquina (só com histórico real de falhas) e integração direta com os sistemas da Motiva.
 
----
-
-<div align="center">
-
-<h2>Referências</h2>
-
-</div>
-
-<p align="justify">
-Inserir as referências efetivamente consultadas durante o desenvolvimento do projeto, incluindo documentos regulatórios, normas técnicas, materiais institucionais e referências acadêmicas.
-</p>
-
-### Documentos complementares
-
-- [Pesquisa e fundamentação](docs/pesquisa-fundamentacao.md)
-- [Dados e indicadores](docs/dados-indicadores.md)
-- [Arquitetura e decisão](docs/arquitetura-decisao.md)
-- [Contexto e problema](docs/contexto-problema.md)
+**Riscos:** não haver dados reais (seguir com dados simulados, sempre declarados), hipóteses erradas (deixar tudo configurável), escopo grande para o tempo (cortar do fim da lista) e imagens de CFTV (não guardar nem exibir imagens, por causa da LGPD).
