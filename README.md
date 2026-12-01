@@ -125,7 +125,7 @@ A pesquisa abordou métodos de monitoramento de condição, avaliação da saúd
 ### 3.3. Arquitetura computacional, diagnóstico e manutenção
 
 <p align="justify">
-Apresentar os resultados da pesquisa sobre arquitetura de sistemas, processamento de dados, diagnóstico de falhas e estratégias de manutenção.
+A pesquisa investigou arquiteturas computacionais aplicadas ao monitoramento de ativos, métodos de interpretação de dados e critérios para apoiar o diagnóstico de falhas e o planejamento das intervenções de manutenção.
 </p>
 
 **Principais resultados:**
