@@ -130,15 +130,25 @@ Apresentar os resultados da pesquisa sobre arquitetura de sistemas, processament
 
 **Principais resultados:**
 
-- [Inserir resultado da pesquisa.]
-- [Inserir técnica ou abordagem identificada.]
-- [Explicar sua contribuição para a solução.]
+- **Interpretação e diagnóstico:** a ISO 13379-1:2025 apresenta diretrizes para interpretar dados de monitoramento e apoiar a identificação de condições anormais nos equipamentos.
+
+- **Organização do processamento:** a arquitetura de monitoramento pode ser estruturada em etapas de aquisição, tratamento, modelagem, diagnóstico e apoio à decisão.
+
+- **Identificação de anomalias:** a análise de tendências, recorrência de falhas, duração das indisponibilidades e histórico de manutenção contribui para identificar alterações no comportamento dos ativos.
+
+- **Priorização da manutenção:** a condição técnica do equipamento deve ser analisada em conjunto com sua função operacional, localização, impacto de uma falha e qualidade dos dados disponíveis.
+
+- **Contribuição para o CMA:** esses resultados fundamentaram uma proposta de diagnóstico explicável, com regras técnicas, classificação de condição e recomendações justificadas para apoiar as decisões de manutenção.
 
 **Opções de aprofundamento escolhidas:**
 
-<p align="justify">
-Descrever as opções selecionadas e justificar sua aplicação.
-</p>
+- **Arquitetura em camadas:** estruturar o CMA em cinco camadas, separando aquisição, tratamento, modelagem, diagnóstico e decisão.
+
+- **Diagnóstico baseado em regras:** utilizar critérios técnicos e indicadores para classificar a condição dos equipamentos e identificar comportamentos fora do padrão.
+
+- **Priorização orientada ao risco:** combinar saúde do ativo, criticidade operacional e impacto potencial da falha para organizar as prioridades de manutenção.
+
+- **Evolução da análise computacional:** considerar técnicas de aprendizado de máquina em etapas futuras, condicionadas à disponibilidade de dados históricos reais, suficientes e confiáveis para treinamento e validação.
 
 ### 3.4. Síntese da pesquisa
 
