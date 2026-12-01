@@ -17,33 +17,29 @@
 
 ---
 
-<h2>Identificação da equipe</h2>
+## Identificação da equipe
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="70%">Integrante</th>
-      <th align="center" width="30%">RM</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Clara Mei Curvelo</td>
-      <td align="center">575975</td>
-    </tr>
-    <tr>
-      <td>Daniel Turatti</td>
-      <td align="center">574215</td>
-    </tr>
-    <tr>
-      <td>Vinicius de Souza Ramos</td>
-      <td align="center">575185</td>
-    </tr>
-    <tr>
-      <td>Gustavo Mathias</td>
-      <td align="center">575347</td>
-    </tr>
-  </tbody>
+<table style="width: 100%;">
+  <tr>
+    <th align="left" width="80%">Integrante</th>
+    <th align="center" width="20%">RM</th>
+  </tr>
+  <tr>
+    <td>Clara Mei Curvelo</td>
+    <td align="center">575975</td>
+  </tr>
+  <tr>
+    <td>Daniel Turatti</td>
+    <td align="center">574215</td>
+  </tr>
+  <tr>
+    <td>Vinicius de Souza Ramos</td>
+    <td align="center">575185</td>
+  </tr>
+  <tr>
+    <td>Gustavo Mathias</td>
+    <td align="center">575347</td>
+  </tr>
 </table>
 
 ---
