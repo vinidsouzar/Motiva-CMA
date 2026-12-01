@@ -17,6 +17,19 @@
 
 ---
 
+## Identificação da equipe
+
+| Integrante | RM |
+|---|---|
+| [Clara Mei Curvelo] | [RM: 575975] |
+| [Daniel Turatti] | [RM: 574215] |
+| [Vinicius de Souza Ramos] | [RM: 575185] |
+| [Gustavo Mathias] | [RM: 575347] |
+
+---
+
+---
+
 ## 01. Apresentação
 
 O **Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA)** é uma proposta de solução digital voltada ao acompanhamento das condições operacionais de equipamentos eletroeletrônicos presentes na infraestrutura rodoviária.
