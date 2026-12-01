@@ -19,7 +19,7 @@
 
 ## Identificação da equipe
 
-<table style="width: 100%;">
+<table style="width: 150%;">
   <tr>
     <th align="left" width="80%">Integrante</th>
     <th align="center" width="20%">RM</th>
