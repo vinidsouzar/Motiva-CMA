@@ -259,7 +259,7 @@ Os pesos, as curvas e os limites são hipóteses da equipe. Foram definidos para
 ### 4.5. Histórico e qualidade das informações
 
 - Cada equipamento tem uma **leitura por dia**, e essa série alimenta o índice e a tendência.
-- A **janela de análise** é de 30 dias. Depois de uma manutenção, só valem as leituras novas, porque o equipamento passou a ser outro.
+- A **janela de análise** é de 30 dias. Após uma manutenção, o histórico anterior do equipamento é preservado para garantir a rastreabilidade. As leituras anteriores e posteriores à intervenção são analisadas em suas respectivas janelas, permitindo avaliar a evolução da condição do ativo e os efeitos da manutenção.
 - **Dia sem leitura** conta como zero na disponibilidade. Com dois dias seguidos sem leitura, o equipamento é tratado como **inativo**, mesmo sem alarme. É a chamada falha silenciosa.
 - Antes do cálculo, o CMA valida formato, faixas de valor, duplicados e campos ausentes. Registros inválidos voltam para correção.
 - Nenhum dado é sobrescrito. A tabela de resultados guarda cada decisão com a regra e o motivo.
