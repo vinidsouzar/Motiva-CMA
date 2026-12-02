@@ -1,7 +1,5 @@
 # Plano da Sprint 02
 
-> O enunciado pede funcionalidades, sequência de implementação e tecnologias. As tecnologias abaixo são a escolha inicial da equipe e podem mudar conforme o enunciado da Sprint 02 e o ritmo do grupo. A equipe espera que a próxima Sprint envolva implementação de software, banco de dados, modelagem de sistemas e machine learning; o plano foi pensado para isso.
-
 ## Funcionalidades, em ordem de implementação
 
 A ordem segue as cinco camadas da arquitetura (aquisição, tratamento, modelagem, diagnóstico e decisão), seguidas do painel e do aprendizado.
