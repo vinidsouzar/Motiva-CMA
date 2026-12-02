@@ -17,6 +17,8 @@ A ordem segue as cinco camadas da arquitetura (aquisição, tratamento, modelage
 | 9 | **Ciclo de aprendizagem** | Precisão por regra e ajustes sugeridos, sempre com aprovação humana | Python e estatística |
 | 10 | **Detecção de comportamento fora do padrão** | Primeira versão com regras estatísticas (z-score), depois um modelo de anomalias | Python e scikit-learn |
 
+Os itens 1 a 7 formam o núcleo da sprint. Os itens 8 a 10 entram se houver tempo e, portanto, também aparecem como evolução futura no README.
+
 ## Estrutura comum e ampliações do cadastro
 
 Antes de implementar, o cadastro recebe os campos decididos: componente monitorado, trecho, latitude e longitude, e os dados de criticidade (tráfego, local de risco e redundância) e de idade (data de instalação). As leituras passam a registrar também a origem do dado.
