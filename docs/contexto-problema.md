@@ -14,7 +14,7 @@ A função, as falhas e os impactos abaixo são análise da equipe a partir do q
 |---|---|---|
 | **CFTV** (câmeras de monitoramento) | Permite ao centro de controle ver a via e detectar ocorrências | Câmera PTZ |
 | **PMV** (painel de mensagens variáveis) | Mostra aos condutores avisos de neblina, acidente, obra e desvio | Painel de LED e seu controlador |
-| **SAT** (sistema de análise de tráfego) | Coleta dados de tráfego, como contagem e velocidade | Sensores e radares de tráfego |
+| **SAT** (analisador de tráfego) | Coleta dados de tráfego, como contagem e velocidade | Sensores e radares de tráfego |
 | **SCA** (estação meteorológica) | Mede condições do tempo na via | Sensores da estação |
 | **Callbox** (comunicação de emergência) | Permite ao usuário pedir socorro | Terminal de emergência e módulo de comunicação |
 
