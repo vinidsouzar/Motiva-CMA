@@ -19,6 +19,8 @@
 
 ### Identificação da Equipe
 
+**Grupo:** Cypher
+
 <table width="100%" style="width:100%; min-width:100%;">
   <thead>
     <tr>
@@ -51,8 +53,8 @@ A proposta abrange cinco categorias de equipamentos de Sistemas Inteligentes de 
 |:---|:---:|:---|
 | Circuito Fechado de Televisão | **CFTV** | Monitoramento visual da rodovia por câmeras, permitindo acompanhar ocorrências e apoiar a segurança viária. |
 | Painel de Mensagens Variáveis | **PMV** | Exibição de informações e orientações aos usuários, como alertas de trânsito, neblina e condições da via. |
-| Sistema de Análise de Tráfego | **SAT** | Coleta de dados de tráfego, incluindo volume, velocidade e classificação de veículos. |
-| Sistema de Controle Ambiental | **SCA** | Monitoramento das condições meteorológicas por meio de sensores e estações automatizadas. |
+| Analisador de Tráfego | **SAT** | Coleta de dados de tráfego, incluindo volume, velocidade e classificação de veículos. |
+| Sistema Ambiental | **SCA** | Monitoramento das condições meteorológicas por meio de sensores e estações automatizadas. |
 | Terminal de Emergência (Callbox) | **CALLBOX** | Comunicação direta entre usuários da rodovia e o Centro de Controle Operacional (CCO), permitindo solicitar assistência. |
 
 Para aprofundar o desenvolvimento e demonstrar a aplicação dos conceitos propostos, o **PMV será adotado como equipamento piloto**, sem limitar a arquitetura e os critérios gerais de monitoramento às demais categorias.
@@ -86,8 +88,6 @@ Dessa forma, a proposta busca evoluir de um modelo de acompanhamento baseado ape
 ---
 
 <h2>03. Pesquisa e fundamentação</h2>
-
-</div>
 
 <p align="justify">
 Esta seção apresenta os resultados das três frentes de pesquisa utilizadas para fundamentar a proposta do Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA), relacionando os conhecimentos levantados às decisões adotadas no desenvolvimento da solução.
@@ -177,7 +177,7 @@ Os resultados das três frentes de pesquisa fundamentaram as principais decisõe
 
 **Decisões técnicas resultantes da pesquisa:**
 
-- **Escopo dos ativos:** o CMA contemplará cinco categorias de equipamentos ITS: CFTV, Painéis de Mensagens Variáveis (PMV), Sistemas de Análise de Tráfego (SAT), Sistemas de Controle Ambiental (SCA) e Callboxes.
+- **Escopo dos ativos:** o CMA contemplará cinco categorias de equipamentos ITS: CFTV, Painéis de Mensagens Variáveis (PMV), Analisadores de Tráfego (SAT), Sistemas Ambientais (SCA) e Callboxes.
 
 - **Equipamento piloto:** os PMVs foram definidos como piloto para aprofundar a modelagem dos dados, os indicadores, as regras de diagnóstico e os cenários de manutenção. A estrutura desenvolvida poderá servir de referência para as demais categorias.
 
@@ -512,7 +512,7 @@ O CMA recomenda, e uma pessoa decide. O resultado de cada visita (o problema se 
 
 ---
 
-## 09. Planejamento da Sprint 2
+## 09. Planejamento da Sprint 02
 
 Esta seção apresenta o planejamento da próxima sprint, considerando a evolução da pesquisa e documentação para o desenvolvimento progressivo dos componentes do CMA.
 
@@ -548,11 +548,11 @@ Transformar a proposta em um protótipo funcional: carregar e validar os dados d
 | Biblioteca de gráficos ou aplicação web | Painel operacional | Atende as três visões pedidas. |
 | Biblioteca de mapas | Mapa georreferenciado | Usa latitude e longitude. |
 
-A escolha é inicial e pode mudar conforme o enunciado da Sprint 2.
+A escolha é inicial e pode mudar conforme o enunciado da Sprint 02.
 
 ### 9.5. Entregas esperadas
 
-Ao final da Sprint 2: dados carregados e validados, índice de saúde e tendência calculados para os cinco equipamentos, ações recomendadas com regra e justificativa, painel com as três visões e plano da semana. Ficam para depois: análise de qualidade de imagem, assistente de consulta, aprendizado de máquina (só com histórico real de falhas) e integração direta com os sistemas da Motiva.
+Ao final da Sprint 02: dados carregados e validados, índice de saúde e tendência calculados para os cinco equipamentos, ações recomendadas com regra e justificativa, painel com as três visões e plano da semana. Ficam para depois: análise de qualidade de imagem, assistente de consulta, aprendizado de máquina (só com histórico real de falhas) e integração direta com os sistemas da Motiva.
 
 **Riscos:** não haver dados reais (seguir com dados simulados, sempre declarados), hipóteses erradas (deixar tudo configurável), escopo grande para o tempo (cortar do fim da lista) e imagens de CFTV (não guardar nem exibir imagens, por causa da LGPD).
 
@@ -626,6 +626,14 @@ https://www.iso.org/standard/88027.html
 
 Documento utilizado para contextualização do desafio, identificação das categorias de equipamentos ITS e compreensão das necessidades operacionais apresentadas à equipe.
 
+### Documentos complementares
+
+- [Pesquisa e fundamentação](docs/pesquisa-fundamentacao.md)
+- [Contexto e problema](docs/contexto-problema.md)
+- [Dados e indicadores](docs/dados-indicadores.md)
+- [Arquitetura e decisão](docs/arquitetura-decisao.md)
+- [Plano da Sprint 02](docs/plano-sprint-02.md)
+
 ---
 
 <div align="center">
@@ -635,11 +643,3 @@ Documento utilizado para contextualização do desafio, identificação das cate
 <sub>Centro Inteligente de Monitoramento de Ativos Rodoviários</sub>
 
 </div>
-### Documentos complementares
-
-- [Pesquisa e fundamentação](docs/pesquisa-fundamentacao.md)
-- [Contexto e problema](docs/contexto-problema.md)
-- [Dados e indicadores](docs/dados-indicadores.md)
-- [Arquitetura e decisão](docs/arquitetura-decisao.md)
-- [Plano da Sprint 02](docs/plano-sprint-02.md)
-
